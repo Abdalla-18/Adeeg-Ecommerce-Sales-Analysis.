@@ -1,0 +1,1501 @@
+﻿Order ID,Amount,Profit,Quantity,Category,Sub-Category,Payment-Mode
+ADG-00001,583.91,90.62,4,Electronics,Home Appliances,EVC Plus
+ADG-00001,21.87,2.9,1,Fresh Food,Fresh Meat,EVC Plus
+ADG-00001,84.34,14.17,4,Clothing,Children's Clothing,EVC Plus
+ADG-00002,5.83,0.84,1,Groceries,Water & Beverages,Zaad
+ADG-00002,24.17,2.14,5,Fresh Food,Fruits,Zaad
+ADG-00002,59.53,12.0,4,Fresh Food,Fish & Seafood,Zaad
+ADG-00003,89.51,14.1,4,Fresh Food,Fresh Meat,Zaad
+ADG-00003,8.84,0.73,2,Groceries,Tea & Coffee,Zaad
+ADG-00003,3.85,0.38,1,Fresh Food,Vegetables,Zaad
+ADG-00004,241.04,35.31,5,Electronics,Headphones,Zaad
+ADG-00004,16.79,1.73,2,Fresh Food,Chicken,Zaad
+ADG-00004,5.59,1.15,1,Groceries,Cooking Oil,Zaad
+ADG-00005,634.25,79.44,3,Electronics,TV & Audio,Sahal
+ADG-00005,6.47,1.02,2,Groceries,Pasta,Sahal
+ADG-00005,26.39,5.78,4,Groceries,Sugar,Sahal
+ADG-00006,2.91,0.45,1,Groceries,Sugar,Zaad
+ADG-00006,593.98,122.82,4,Electronics,Home Appliances,Zaad
+ADG-00006,155.22,15.55,4,Clothing,Women's Clothing,Zaad
+ADG-00007,88.37,13.53,1,Electronics,Home Appliances,Zaad
+ADG-00007,23.03,4.72,2,Clothing,Shoes,Zaad
+ADG-00007,6.11,1.32,1,Groceries,Sugar,Zaad
+ADG-00008,283.25,24.29,4,Electronics,Computer Accessories,EVC Plus
+ADG-00008,12.2,1.82,2,Groceries,Milk & Dairy,EVC Plus
+ADG-00008,8.66,1.11,4,Groceries,Flour,EVC Plus
+ADG-00009,23.21,3.46,3,Groceries,Rice & Grains,EVC Plus
+ADG-00009,25.45,2.77,5,Groceries,Sugar,EVC Plus
+ADG-00009,25.49,4.07,5,Groceries,Sugar,EVC Plus
+ADG-00010,9.66,0.79,4,Groceries,Milk & Dairy,EVC Plus
+ADG-00010,36.59,5.51,5,Clothing,Children's Clothing,EVC Plus
+ADG-00010,45.42,6.72,3,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00011,140.05,13.59,4,Clothing,Women's Clothing,Cash on Delivery
+ADG-00011,47.55,9.12,5,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00011,3.15,0.69,3,Groceries,Sugar,Cash on Delivery
+ADG-00012,33.5,4.57,2,Clothing,Children's Clothing,EVC Plus
+ADG-00012,47.63,9.3,3,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00012,36.72,6.73,1,Clothing,Women's Clothing,EVC Plus
+ADG-00013,1.63,0.21,2,Groceries,Water & Beverages,Zaad
+ADG-00013,20.99,3.49,2,Clothing,Women's Clothing,Zaad
+ADG-00013,1157.0,246.3,5,Electronics,TV & Audio,Zaad
+ADG-00014,161.52,25.02,3,Electronics,Headphones,Zaad
+ADG-00014,46.56,9.72,4,Groceries,Tea & Coffee,Zaad
+ADG-00014,4.33,0.72,4,Fresh Food,Fresh Dairy,Zaad
+ADG-00015,34.06,7.21,3,Clothing,Fashion Accessories,Zaad
+ADG-00015,255.02,45.68,2,Electronics,Mobile Phones,Zaad
+ADG-00015,103.09,9.29,5,Electronics,Headphones,Zaad
+ADG-00016,12.72,1.09,2,Clothing,Men's Clothing,Zaad
+ADG-00016,86.09,14.29,1,Electronics,Mobile Phones,Zaad
+ADG-00016,61.1,12.14,5,Fresh Food,Fresh Meat,Zaad
+ADG-00017,135.91,31.56,5,Clothing,Shoes,Cash on Delivery
+ADG-00017,5.65,1.31,2,Groceries,Water & Beverages,Cash on Delivery
+ADG-00017,64.0,15.13,3,Clothing,Men's Clothing,Cash on Delivery
+ADG-00018,7.61,1.61,1,Fresh Food,Vegetables,Bank Transfer
+ADG-00018,58.41,5.15,5,Groceries,Tea & Coffee,Bank Transfer
+ADG-00018,23.34,4.97,5,Groceries,Cooking Oil,Bank Transfer
+ADG-00019,5.94,0.62,2,Fresh Food,Fresh Dairy,Zaad
+ADG-00019,585.66,60.41,3,Electronics,Mobile Phones,Zaad
+ADG-00019,2.65,0.58,2,Groceries,Milk & Dairy,Zaad
+ADG-00020,9.07,0.75,2,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00020,35.36,7.05,4,Groceries,Cooking Oil,EVC Plus
+ADG-00020,12.24,1.19,3,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00021,488.93,89.44,5,Electronics,Mobile Phones,Cash on Delivery
+ADG-00021,12.53,1.22,4,Groceries,Pasta,Cash on Delivery
+ADG-00021,50.27,6.61,1,Clothing,Shoes,Cash on Delivery
+ADG-00022,23.88,3.94,4,Groceries,Water & Beverages,Cash on Delivery
+ADG-00022,19.54,3.76,4,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00022,67.67,7.74,5,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00023,13.57,2.67,4,Fresh Food,Fresh Dairy,Zaad
+ADG-00023,7.3,0.76,3,Groceries,Water & Beverages,Zaad
+ADG-00023,190.56,18.09,1,Electronics,Mobile Phones,Zaad
+ADG-00024,19.66,3.34,1,Clothing,Bags,Cash on Delivery
+ADG-00024,13.9,2.59,4,Groceries,Flour,Cash on Delivery
+ADG-00024,17.49,3.08,1,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00025,10.71,1.24,2,Fresh Food,Vegetables,Cash on Delivery
+ADG-00025,4.65,0.8,1,Groceries,Water & Beverages,Cash on Delivery
+ADG-00025,101.7,18.59,5,Clothing,Bags,Cash on Delivery
+ADG-00026,22.23,3.03,3,Groceries,Milk & Dairy,Bank Transfer
+ADG-00026,52.73,4.81,5,Groceries,Cooking Oil,Bank Transfer
+ADG-00026,27.38,3.13,1,Clothing,Men's Clothing,Bank Transfer
+ADG-00027,56.63,11.57,3,Fresh Food,Fresh Meat,EVC Plus
+ADG-00027,1.89,0.38,1,Fresh Food,Fruits,EVC Plus
+ADG-00027,12.31,1.82,3,Groceries,Flour,EVC Plus
+ADG-00028,5.88,0.87,5,Fresh Food,Vegetables,EVC Plus
+ADG-00028,21.68,1.89,5,Groceries,Pasta,EVC Plus
+ADG-00028,3.15,0.4,1,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00029,19.56,3.12,3,Clothing,Children's Clothing,Cash on Delivery
+ADG-00029,17.6,2.06,4,Fresh Food,Vegetables,Cash on Delivery
+ADG-00029,1.7,0.37,3,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00030,15.09,2.59,3,Groceries,Flour,EVC Plus
+ADG-00030,40.24,3.35,3,Clothing,Shoes,EVC Plus
+ADG-00030,4.32,0.93,3,Groceries,Pasta,EVC Plus
+ADG-00031,10.52,1.36,1,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00031,1.47,0.27,2,Groceries,Water & Beverages,EVC Plus
+ADG-00031,9.01,2.1,3,Fresh Food,Vegetables,EVC Plus
+ADG-00032,13.69,2.41,3,Groceries,Cooking Oil,EVC Plus
+ADG-00032,4.83,0.98,1,Clothing,Fashion Accessories,EVC Plus
+ADG-00032,27.8,4.22,5,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00033,56.61,5.15,3,Electronics,Computer Accessories,Cash on Delivery
+ADG-00033,48.03,6.55,3,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00033,4.75,0.66,4,Groceries,Pasta,Cash on Delivery
+ADG-00034,114.11,16.15,5,Clothing,Men's Clothing,EVC Plus
+ADG-00034,3.7,0.78,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00034,69.94,7.28,5,Clothing,Children's Clothing,EVC Plus
+ADG-00035,3.18,0.34,1,Groceries,Water & Beverages,EVC Plus
+ADG-00035,14.48,2.57,4,Groceries,Pasta,EVC Plus
+ADG-00035,47.97,6.43,4,Fresh Food,Fresh Meat,EVC Plus
+ADG-00036,9.16,0.87,3,Clothing,Fashion Accessories,Sahal
+ADG-00036,57.6,10.66,3,Clothing,Children's Clothing,Sahal
+ADG-00036,16.82,3.13,3,Electronics,Phone Accessories,Sahal
+ADG-00037,69.14,13.37,4,Electronics,Computer Accessories,EVC Plus
+ADG-00037,17.64,3.3,3,Groceries,Sugar,EVC Plus
+ADG-00037,17.48,3.27,5,Clothing,Fashion Accessories,EVC Plus
+ADG-00038,15.27,2.06,2,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00038,80.0,8.38,2,Clothing,Women's Clothing,Cash on Delivery
+ADG-00038,31.98,6.83,5,Groceries,Flour,Cash on Delivery
+ADG-00039,39.86,4.17,2,Clothing,Bags,EVC Plus
+ADG-00039,10.27,1.42,4,Groceries,Cooking Oil,EVC Plus
+ADG-00039,106.96,21.37,5,Clothing,Shoes,EVC Plus
+ADG-00040,91.55,10.17,4,Fresh Food,Fresh Meat,Card
+ADG-00040,66.17,8.28,4,Clothing,Bags,Card
+ADG-00040,85.44,18.0,4,Fresh Food,Fish & Seafood,Card
+ADG-00041,791.88,133.61,4,Electronics,Mobile Phones,EVC Plus
+ADG-00041,4.76,0.5,3,Groceries,Flour,EVC Plus
+ADG-00041,37.58,3.56,2,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00042,217.28,34.83,4,Electronics,Mobile Phones,EVC Plus
+ADG-00042,7.72,1.01,3,Groceries,Flour,EVC Plus
+ADG-00042,2.17,0.27,2,Groceries,Water & Beverages,EVC Plus
+ADG-00043,147.69,33.22,4,Clothing,Shoes,Zaad
+ADG-00043,14.07,2.76,2,Groceries,Tea & Coffee,Zaad
+ADG-00043,8.04,0.8,3,Fresh Food,Fruits,Zaad
+ADG-00044,16.77,3.59,4,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00044,15.01,2.58,1,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00044,16.13,2.2,4,Clothing,Children's Clothing,Cash on Delivery
+ADG-00045,39.11,3.55,5,Groceries,Flour,Zaad
+ADG-00045,67.64,9.64,5,Fresh Food,Fish & Seafood,Zaad
+ADG-00045,15.72,1.9,4,Fresh Food,Fresh Herbs,Zaad
+ADG-00046,38.78,7.0,2,Clothing,Children's Clothing,Cash on Delivery
+ADG-00046,12.4,1.69,3,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00046,59.0,9.24,4,Groceries,Cooking Oil,Cash on Delivery
+ADG-00047,2.47,0.21,1,Groceries,Pasta,EVC Plus
+ADG-00047,50.8,8.25,3,Groceries,Rice & Grains,EVC Plus
+ADG-00047,357.85,71.76,4,Electronics,TV & Audio,EVC Plus
+ADG-00048,6.19,0.82,1,Fresh Food,Fresh Dairy,Cash on Delivery
+ADG-00048,21.48,4.27,4,Groceries,Water & Beverages,Cash on Delivery
+ADG-00048,439.75,70.09,3,Electronics,Home Appliances,Cash on Delivery
+ADG-00049,621.74,122.07,3,Electronics,TV & Audio,EVC Plus
+ADG-00049,29.09,2.8,5,Groceries,Cooking Oil,EVC Plus
+ADG-00049,11.53,2.25,3,Groceries,Milk & Dairy,EVC Plus
+ADG-00050,18.91,2.83,3,Fresh Food,Fruits,Zaad
+ADG-00050,1.45,0.26,1,Fresh Food,Fresh Dairy,Zaad
+ADG-00050,13.43,1.38,2,Fresh Food,Fresh Dairy,Zaad
+ADG-00051,12.9,1.79,2,Groceries,Flour,Cash on Delivery
+ADG-00051,14.5,2.74,1,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00051,205.98,35.39,4,Electronics,Headphones,Cash on Delivery
+ADG-00052,3.67,0.36,3,Fresh Food,Fresh Herbs,Zaad
+ADG-00052,130.94,22.24,5,Clothing,Shoes,Zaad
+ADG-00052,8.44,1.5,4,Groceries,Milk & Dairy,Zaad
+ADG-00053,7.88,1.76,1,Groceries,Cooking Oil,EVC Plus
+ADG-00053,20.43,3.95,3,Fresh Food,Fruits,EVC Plus
+ADG-00053,65.19,12.64,3,Fresh Food,Fresh Meat,EVC Plus
+ADG-00054,16.07,1.8,2,Clothing,Bags,Cash on Delivery
+ADG-00054,2.8,0.48,1,Groceries,Pasta,Cash on Delivery
+ADG-00054,29.25,2.74,2,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00055,183.4,37.24,4,Electronics,Computer Accessories,EVC Plus
+ADG-00055,68.34,12.49,2,Clothing,Men's Clothing,EVC Plus
+ADG-00055,7.87,1.74,5,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00056,92.39,20.23,4,Clothing,Women's Clothing,Zaad
+ADG-00056,25.21,2.67,2,Clothing,Bags,Zaad
+ADG-00056,99.96,16.3,3,Electronics,Phone Accessories,Zaad
+ADG-00057,10.38,1.85,2,Groceries,Milk & Dairy,Zaad
+ADG-00057,71.2,7.45,5,Groceries,Cooking Oil,Zaad
+ADG-00057,37.01,8.43,5,Clothing,Fashion Accessories,Zaad
+ADG-00058,12.5,1.83,2,Groceries,Milk & Dairy,Zaad
+ADG-00058,30.28,7.06,5,Fresh Food,Chicken,Zaad
+ADG-00058,11.14,1.02,4,Fresh Food,Fresh Dairy,Zaad
+ADG-00059,19.43,3.44,4,Fresh Food,Chicken,EVC Plus
+ADG-00059,17.58,1.77,3,Groceries,Water & Beverages,EVC Plus
+ADG-00059,9.06,1.4,1,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00060,3.03,0.43,1,Groceries,Flour,Bank Transfer
+ADG-00060,13.13,3.01,2,Fresh Food,Vegetables,Bank Transfer
+ADG-00060,45.88,7.45,2,Clothing,Women's Clothing,Bank Transfer
+ADG-00061,21.01,4.93,4,Fresh Food,Fruits,Cash on Delivery
+ADG-00061,0.59,0.09,1,Groceries,Water & Beverages,Cash on Delivery
+ADG-00061,114.3,9.29,4,Electronics,Computer Accessories,Cash on Delivery
+ADG-00062,18.69,2.59,3,Groceries,Milk & Dairy,Zaad
+ADG-00062,33.49,5.64,5,Fresh Food,Fish & Seafood,Zaad
+ADG-00062,11.99,2.86,5,Groceries,Pasta,Zaad
+ADG-00063,14.45,3.44,4,Groceries,Flour,EVC Plus
+ADG-00063,14.76,2.38,2,Fresh Food,Fresh Meat,EVC Plus
+ADG-00063,1.72,0.23,1,Fresh Food,Fruits,EVC Plus
+ADG-00064,28.28,6.48,5,Fresh Food,Fish & Seafood,Zaad
+ADG-00064,27.18,3.48,5,Groceries,Sugar,Zaad
+ADG-00064,12.49,2.63,5,Groceries,Pasta,Zaad
+ADG-00065,112.3,25.13,5,Clothing,Shoes,EVC Plus
+ADG-00065,50.98,6.24,1,Electronics,Computer Accessories,EVC Plus
+ADG-00065,53.44,4.71,5,Clothing,Bags,EVC Plus
+ADG-00066,15.83,2.23,5,Fresh Food,Fresh Herbs,Zaad
+ADG-00066,25.47,4.89,1,Clothing,Women's Clothing,Zaad
+ADG-00066,9.28,1.36,3,Groceries,Pasta,Zaad
+ADG-00067,78.33,15.49,4,Fresh Food,Fish & Seafood,Zaad
+ADG-00067,23.48,3.1,5,Groceries,Cooking Oil,Zaad
+ADG-00067,51.38,5.53,4,Clothing,Bags,Zaad
+ADG-00068,7.67,0.85,3,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00068,15.12,3.59,2,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00068,26.09,4.13,2,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00069,8.18,1.4,3,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00069,46.09,9.62,3,Fresh Food,Chicken,EVC Plus
+ADG-00069,3.1,0.47,1,Groceries,Milk & Dairy,EVC Plus
+ADG-00070,28.61,2.92,5,Groceries,Milk & Dairy,Bank Transfer
+ADG-00070,15.21,2.85,2,Fresh Food,Fish & Seafood,Bank Transfer
+ADG-00070,0.99,0.14,2,Fresh Food,Fresh Herbs,Bank Transfer
+ADG-00071,38.79,9.17,1,Clothing,Women's Clothing,Cash on Delivery
+ADG-00071,17.01,3.42,4,Groceries,Pasta,Cash on Delivery
+ADG-00071,7.31,0.69,1,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00072,3.68,0.4,1,Fresh Food,Fresh Herbs,Zaad
+ADG-00072,34.91,5.01,1,Electronics,Phone Accessories,Zaad
+ADG-00072,10.63,0.87,3,Fresh Food,Fresh Herbs,Zaad
+ADG-00073,101.69,18.57,3,Electronics,Headphones,Zaad
+ADG-00073,19.52,2.16,5,Fresh Food,Vegetables,Zaad
+ADG-00073,41.71,8.13,4,Groceries,Cooking Oil,Zaad
+ADG-00074,18.77,4.07,2,Clothing,Bags,EVC Plus
+ADG-00074,313.15,45.14,5,Electronics,Home Appliances,EVC Plus
+ADG-00074,24.83,2.97,4,Groceries,Cooking Oil,EVC Plus
+ADG-00075,8.29,1.62,3,Groceries,Milk & Dairy,EVC Plus
+ADG-00075,1.31,0.13,2,Groceries,Water & Beverages,EVC Plus
+ADG-00075,32.69,7.26,5,Groceries,Sugar,EVC Plus
+ADG-00076,49.57,5.7,3,Fresh Food,Fresh Meat,EVC Plus
+ADG-00076,46.88,8.29,4,Groceries,Cooking Oil,EVC Plus
+ADG-00076,69.56,14.49,4,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00077,18.14,2.98,1,Clothing,Bags,EVC Plus
+ADG-00077,4.17,0.7,1,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00077,29.24,3.87,5,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00078,31.89,7.14,5,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00078,6.67,0.98,4,Fresh Food,Fruits,Cash on Delivery
+ADG-00078,63.13,8.16,4,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00079,22.51,1.96,2,Groceries,Rice & Grains,EVC Plus
+ADG-00079,49.72,11.41,5,Fresh Food,Fruits,EVC Plus
+ADG-00079,2.44,0.27,1,Groceries,Pasta,EVC Plus
+ADG-00080,56.7,12.76,4,Fresh Food,Chicken,Sahal
+ADG-00080,3.96,0.86,5,Fresh Food,Fresh Herbs,Sahal
+ADG-00080,8.82,2.09,5,Groceries,Sugar,Sahal
+ADG-00081,375.68,52.85,5,Electronics,Home Appliances,Cash on Delivery
+ADG-00081,5.33,0.59,3,Groceries,Pasta,Cash on Delivery
+ADG-00081,186.66,27.45,1,Electronics,Mobile Phones,Cash on Delivery
+ADG-00082,6.18,1.09,5,Groceries,Flour,Zaad
+ADG-00082,54.43,7.86,2,Clothing,Men's Clothing,Zaad
+ADG-00082,2.54,0.61,1,Groceries,Tea & Coffee,Zaad
+ADG-00083,7.26,1.6,3,Fresh Food,Fresh Dairy,Sahal
+ADG-00083,247.83,30.74,2,Electronics,TV & Audio,Sahal
+ADG-00083,29.79,4.42,2,Fresh Food,Fish & Seafood,Sahal
+ADG-00084,258.31,33.84,4,Electronics,Computer Accessories,Sahal
+ADG-00084,9.6,1.93,3,Fresh Food,Vegetables,Sahal
+ADG-00084,5.61,1.08,2,Fresh Food,Fresh Dairy,Sahal
+ADG-00085,47.1,6.7,5,Fresh Food,Chicken,Sahal
+ADG-00085,5.56,1.2,1,Groceries,Water & Beverages,Sahal
+ADG-00085,3.95,0.74,1,Groceries,Tea & Coffee,Sahal
+ADG-00086,130.89,22.17,5,Electronics,Phone Accessories,Sahal
+ADG-00086,8.46,1.91,3,Fresh Food,Fresh Dairy,Sahal
+ADG-00086,9.22,1.85,1,Groceries,Tea & Coffee,Sahal
+ADG-00087,13.88,1.74,5,Fresh Food,Vegetables,Sahal
+ADG-00087,4.32,0.59,3,Fresh Food,Fresh Herbs,Sahal
+ADG-00087,124.37,24.33,1,Electronics,Home Appliances,Sahal
+ADG-00088,9.88,1.14,1,Fresh Food,Chicken,EVC Plus
+ADG-00088,37.55,6.48,5,Groceries,Milk & Dairy,EVC Plus
+ADG-00088,5.68,0.8,2,Fresh Food,Vegetables,EVC Plus
+ADG-00089,3.76,0.8,3,Fresh Food,Fresh Herbs,Card
+ADG-00089,164.72,32.49,4,Electronics,Computer Accessories,Card
+ADG-00089,20.3,4.6,5,Fresh Food,Vegetables,Card
+ADG-00090,6.67,1.25,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00090,95.2,11.14,2,Clothing,Shoes,EVC Plus
+ADG-00090,40.34,5.64,2,Clothing,Men's Clothing,EVC Plus
+ADG-00091,20.97,3.06,1,Clothing,Men's Clothing,EVC Plus
+ADG-00091,39.16,3.24,5,Groceries,Milk & Dairy,EVC Plus
+ADG-00091,59.59,13.44,4,Clothing,Fashion Accessories,EVC Plus
+ADG-00092,10.14,1.22,2,Fresh Food,Vegetables,EVC Plus
+ADG-00092,5.9,1.38,4,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00092,5.22,1.11,2,Fresh Food,Vegetables,EVC Plus
+ADG-00093,17.26,1.54,4,Groceries,Sugar,Cash on Delivery
+ADG-00093,8.5,1.27,1,Groceries,Cooking Oil,Cash on Delivery
+ADG-00093,27.37,6.21,1,Clothing,Bags,Cash on Delivery
+ADG-00094,211.18,18.47,5,Electronics,Computer Accessories,Card
+ADG-00094,23.63,2.01,5,Groceries,Milk & Dairy,Card
+ADG-00094,62.8,10.92,1,Electronics,Headphones,Card
+ADG-00095,50.91,7.24,5,Groceries,Tea & Coffee,Card
+ADG-00095,204.28,20.92,4,Electronics,Headphones,Card
+ADG-00095,44.06,10.39,1,Electronics,Computer Accessories,Card
+ADG-00096,3.04,0.62,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00096,71.55,8.85,3,Electronics,Home Appliances,EVC Plus
+ADG-00096,132.51,30.55,2,Electronics,Home Appliances,EVC Plus
+ADG-00097,13.48,2.41,4,Clothing,Fashion Accessories,Zaad
+ADG-00097,3.31,0.35,1,Clothing,Fashion Accessories,Zaad
+ADG-00097,27.67,3.62,2,Clothing,Fashion Accessories,Zaad
+ADG-00098,12.8,1.58,4,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00098,31.34,5.29,4,Groceries,Cooking Oil,Cash on Delivery
+ADG-00098,3.8,0.36,1,Fresh Food,Fruits,Cash on Delivery
+ADG-00099,352.25,72.09,3,Electronics,Mobile Phones,EVC Plus
+ADG-00099,38.6,4.14,2,Clothing,Bags,EVC Plus
+ADG-00099,7.86,1.25,3,Fresh Food,Vegetables,EVC Plus
+ADG-00100,26.34,2.43,3,Fresh Food,Chicken,Zaad
+ADG-00100,30.13,3.35,4,Groceries,Tea & Coffee,Zaad
+ADG-00100,7.62,1.01,1,Groceries,Milk & Dairy,Zaad
+ADG-00101,44.12,9.29,4,Clothing,Children's Clothing,Zaad
+ADG-00101,25.02,4.42,2,Clothing,Bags,Zaad
+ADG-00101,49.05,7.05,3,Clothing,Shoes,Zaad
+ADG-00102,69.94,14.35,4,Clothing,Fashion Accessories,EVC Plus
+ADG-00102,12.95,2.97,4,Groceries,Milk & Dairy,EVC Plus
+ADG-00102,11.75,2.31,5,Groceries,Cooking Oil,EVC Plus
+ADG-00103,15.1,3.13,1,Clothing,Fashion Accessories,EVC Plus
+ADG-00103,21.73,2.58,2,Fresh Food,Chicken,EVC Plus
+ADG-00103,58.5,5.37,4,Clothing,Fashion Accessories,EVC Plus
+ADG-00104,102.73,22.51,5,Fresh Food,Fish & Seafood,Zaad
+ADG-00104,21.41,4.5,3,Fresh Food,Fruits,Zaad
+ADG-00104,7.78,1.44,1,Fresh Food,Fruits,Zaad
+ADG-00105,172.54,32.51,5,Clothing,Men's Clothing,EVC Plus
+ADG-00105,20.38,3.03,3,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00105,8.66,1.41,2,Groceries,Milk & Dairy,EVC Plus
+ADG-00106,51.25,8.93,4,Fresh Food,Chicken,Cash on Delivery
+ADG-00106,13.62,1.73,1,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00106,190.48,37.49,1,Electronics,Mobile Phones,Cash on Delivery
+ADG-00107,8.25,1.12,2,Fresh Food,Fresh Dairy,Zaad
+ADG-00107,4.01,0.35,3,Groceries,Pasta,Zaad
+ADG-00107,73.32,13.81,3,Clothing,Men's Clothing,Zaad
+ADG-00108,18.58,2.75,2,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00108,19.11,2.1,4,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00108,42.66,9.44,1,Clothing,Shoes,EVC Plus
+ADG-00109,2.12,0.42,2,Fresh Food,Fresh Herbs,Zaad
+ADG-00109,40.26,8.84,5,Clothing,Men's Clothing,Zaad
+ADG-00109,5.82,0.71,2,Groceries,Water & Beverages,Zaad
+ADG-00110,150.76,21.53,5,Electronics,Headphones,Zaad
+ADG-00110,15.28,3.21,4,Groceries,Water & Beverages,Zaad
+ADG-00110,81.97,15.37,5,Clothing,Children's Clothing,Zaad
+ADG-00111,7.23,0.74,2,Groceries,Flour,Sahal
+ADG-00111,27.84,4.11,2,Fresh Food,Fish & Seafood,Sahal
+ADG-00111,27.09,4.29,2,Fresh Food,Fish & Seafood,Sahal
+ADG-00112,6.34,0.87,5,Groceries,Pasta,EVC Plus
+ADG-00112,25.2,5.9,2,Groceries,Cooking Oil,EVC Plus
+ADG-00112,46.34,6.79,4,Fresh Food,Chicken,EVC Plus
+ADG-00113,13.35,1.66,2,Groceries,Rice & Grains,Zaad
+ADG-00113,18.62,3.79,4,Fresh Food,Vegetables,Zaad
+ADG-00113,13.88,1.71,1,Fresh Food,Fish & Seafood,Zaad
+ADG-00114,5.56,0.84,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00114,5.42,1.0,1,Groceries,Sugar,EVC Plus
+ADG-00114,24.82,5.41,4,Groceries,Rice & Grains,EVC Plus
+ADG-00115,163.46,32.37,2,Electronics,Mobile Phones,Sahal
+ADG-00115,60.62,6.46,5,Clothing,Fashion Accessories,Sahal
+ADG-00115,19.72,3.38,2,Groceries,Tea & Coffee,Sahal
+ADG-00116,23.51,2.98,3,Fresh Food,Vegetables,Zaad
+ADG-00116,34.56,6.52,5,Fresh Food,Fresh Dairy,Zaad
+ADG-00116,6.95,1.52,1,Groceries,Sugar,Zaad
+ADG-00117,9.28,1.75,2,Groceries,Water & Beverages,Cash on Delivery
+ADG-00117,44.79,6.27,3,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00117,18.44,2.3,4,Groceries,Flour,Cash on Delivery
+ADG-00118,40.7,8.3,5,Electronics,Headphones,Sahal
+ADG-00118,48.63,9.32,4,Clothing,Fashion Accessories,Sahal
+ADG-00118,41.78,6.21,4,Clothing,Bags,Sahal
+ADG-00119,13.81,1.39,3,Groceries,Milk & Dairy,Zaad
+ADG-00119,4.96,0.89,1,Clothing,Children's Clothing,Zaad
+ADG-00119,32.88,3.46,1,Clothing,Men's Clothing,Zaad
+ADG-00120,298.88,67.4,2,Electronics,Home Appliances,Sahal
+ADG-00120,115.68,25.48,2,Electronics,Headphones,Sahal
+ADG-00120,2.31,0.43,3,Groceries,Water & Beverages,Sahal
+ADG-00121,7.44,0.7,2,Groceries,Milk & Dairy,EVC Plus
+ADG-00121,7.43,1.3,4,Groceries,Tea & Coffee,EVC Plus
+ADG-00121,2.11,0.28,1,Fresh Food,Chicken,EVC Plus
+ADG-00122,18.76,1.77,1,Clothing,Shoes,Zaad
+ADG-00122,48.08,6.15,3,Clothing,Men's Clothing,Zaad
+ADG-00122,9.7,1.83,2,Fresh Food,Fresh Dairy,Zaad
+ADG-00123,22.72,4.44,2,Fresh Food,Fish & Seafood,Zaad
+ADG-00123,20.18,3.04,4,Fresh Food,Vegetables,Zaad
+ADG-00123,12.53,2.18,2,Groceries,Flour,Zaad
+ADG-00124,44.25,8.1,2,Electronics,Headphones,Zaad
+ADG-00124,6.86,1.27,1,Groceries,Milk & Dairy,Zaad
+ADG-00124,17.0,1.51,4,Groceries,Tea & Coffee,Zaad
+ADG-00125,20.85,1.9,4,Fresh Food,Vegetables,Zaad
+ADG-00125,625.31,63.23,3,Electronics,Mobile Phones,Zaad
+ADG-00125,454.25,85.98,4,Electronics,TV & Audio,Zaad
+ADG-00126,2.84,0.25,1,Groceries,Flour,EVC Plus
+ADG-00126,13.59,2.64,5,Groceries,Sugar,EVC Plus
+ADG-00126,47.5,7.88,4,Clothing,Shoes,EVC Plus
+ADG-00127,4.33,0.49,1,Groceries,Milk & Dairy,EVC Plus
+ADG-00127,44.3,8.04,3,Clothing,Bags,EVC Plus
+ADG-00127,6.96,1.04,1,Clothing,Fashion Accessories,EVC Plus
+ADG-00128,3.72,0.66,1,Groceries,Sugar,Zaad
+ADG-00128,2.16,0.22,1,Groceries,Cooking Oil,Zaad
+ADG-00128,10.85,2.23,3,Groceries,Pasta,Zaad
+ADG-00129,9.04,0.89,3,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00129,94.01,8.48,4,Electronics,Headphones,EVC Plus
+ADG-00129,17.4,2.81,1,Clothing,Bags,EVC Plus
+ADG-00130,34.05,6.94,3,Clothing,Women's Clothing,Zaad
+ADG-00130,24.45,3.95,1,Electronics,Computer Accessories,Zaad
+ADG-00130,5.47,0.76,2,Groceries,Rice & Grains,Zaad
+ADG-00131,927.73,180.21,5,Electronics,Mobile Phones,Cash on Delivery
+ADG-00131,43.32,9.81,3,Clothing,Women's Clothing,Cash on Delivery
+ADG-00131,18.05,2.89,5,Groceries,Flour,Cash on Delivery
+ADG-00132,12.41,1.92,4,Groceries,Rice & Grains,Zaad
+ADG-00132,3.44,0.53,3,Groceries,Milk & Dairy,Zaad
+ADG-00132,101.3,20.09,5,Fresh Food,Fresh Meat,Zaad
+ADG-00133,24.51,4.1,2,Fresh Food,Chicken,Cash on Delivery
+ADG-00133,37.7,3.16,1,Clothing,Women's Clothing,Cash on Delivery
+ADG-00133,3.82,0.31,1,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00134,10.99,1.81,3,Clothing,Fashion Accessories,EVC Plus
+ADG-00134,5.86,0.6,1,Groceries,Pasta,EVC Plus
+ADG-00134,32.71,5.34,2,Groceries,Rice & Grains,EVC Plus
+ADG-00135,308.63,31.28,5,Electronics,Mobile Phones,EVC Plus
+ADG-00135,110.17,16.48,5,Clothing,Men's Clothing,EVC Plus
+ADG-00135,34.06,4.44,3,Electronics,Phone Accessories,EVC Plus
+ADG-00136,2.12,0.24,2,Groceries,Milk & Dairy,Zaad
+ADG-00136,8.89,0.95,1,Clothing,Bags,Zaad
+ADG-00136,9.5,2.23,1,Fresh Food,Chicken,Zaad
+ADG-00137,1.18,0.25,1,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00137,30.75,4.07,2,Groceries,Rice & Grains,Cash on Delivery
+ADG-00137,16.08,1.41,3,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00138,38.37,8.32,1,Clothing,Women's Clothing,Zaad
+ADG-00138,9.6,0.92,2,Fresh Food,Fish & Seafood,Zaad
+ADG-00138,6.85,1.4,1,Clothing,Men's Clothing,Zaad
+ADG-00139,15.35,3.53,3,Groceries,Sugar,Zaad
+ADG-00139,0.66,0.06,1,Groceries,Milk & Dairy,Zaad
+ADG-00139,63.91,13.78,2,Electronics,Home Appliances,Zaad
+ADG-00140,1.84,0.32,1,Groceries,Pasta,Cash on Delivery
+ADG-00140,37.54,7.11,4,Clothing,Shoes,Cash on Delivery
+ADG-00140,8.05,1.22,2,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00141,30.6,4.89,2,Fresh Food,Fish & Seafood,Zaad
+ADG-00141,31.4,4.44,1,Electronics,Home Appliances,Zaad
+ADG-00141,6.11,1.46,5,Fresh Food,Fresh Herbs,Zaad
+ADG-00142,127.61,26.16,3,Electronics,Computer Accessories,Bank Transfer
+ADG-00142,45.55,5.61,5,Fresh Food,Fish & Seafood,Bank Transfer
+ADG-00142,10.85,2.22,1,Groceries,Tea & Coffee,Bank Transfer
+ADG-00143,34.99,8.25,5,Fresh Food,Fresh Dairy,Cash on Delivery
+ADG-00143,20.61,4.26,3,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00143,173.91,36.1,5,Clothing,Women's Clothing,Cash on Delivery
+ADG-00144,16.53,1.4,3,Groceries,Water & Beverages,EVC Plus
+ADG-00144,42.76,9.91,5,Clothing,Bags,EVC Plus
+ADG-00144,112.63,17.85,5,Clothing,Shoes,EVC Plus
+ADG-00145,6.79,0.54,1,Groceries,Tea & Coffee,Sahal
+ADG-00145,27.81,3.01,2,Electronics,Phone Accessories,Sahal
+ADG-00145,4.46,0.78,1,Clothing,Children's Clothing,Sahal
+ADG-00146,11.85,2.73,1,Clothing,Children's Clothing,Sahal
+ADG-00146,9.89,1.01,3,Fresh Food,Fruits,Sahal
+ADG-00146,19.58,2.11,4,Groceries,Sugar,Sahal
+ADG-00147,23.95,4.55,4,Groceries,Cooking Oil,Sahal
+ADG-00147,41.33,9.88,5,Groceries,Rice & Grains,Sahal
+ADG-00147,300.84,68.4,2,Electronics,Mobile Phones,Sahal
+ADG-00148,7.0,1.39,4,Fresh Food,Fruits,Sahal
+ADG-00148,7.85,1.84,2,Groceries,Water & Beverages,Sahal
+ADG-00148,27.44,3.36,3,Clothing,Fashion Accessories,Sahal
+ADG-00149,5.32,0.47,1,Fresh Food,Fresh Dairy,Zaad
+ADG-00149,28.77,4.57,2,Fresh Food,Chicken,Zaad
+ADG-00149,19.71,3.09,4,Fresh Food,Fish & Seafood,Zaad
+ADG-00150,3.06,0.4,1,Groceries,Flour,Cash on Delivery
+ADG-00150,224.31,31.42,3,Electronics,Mobile Phones,Cash on Delivery
+ADG-00150,13.45,3.2,1,Clothing,Bags,Cash on Delivery
+ADG-00151,5.09,0.76,2,Fresh Food,Fresh Herbs,Sahal
+ADG-00151,11.71,1.7,2,Groceries,Water & Beverages,Sahal
+ADG-00151,6.41,0.8,5,Fresh Food,Fresh Herbs,Sahal
+ADG-00152,2.55,0.21,2,Groceries,Pasta,Cash on Delivery
+ADG-00152,2.97,0.34,2,Groceries,Pasta,Cash on Delivery
+ADG-00152,34.0,4.4,4,Fresh Food,Fruits,Cash on Delivery
+ADG-00153,1.91,0.32,3,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00153,6.36,0.55,3,Groceries,Sugar,Cash on Delivery
+ADG-00153,42.83,7.29,2,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00154,13.3,2.67,5,Groceries,Water & Beverages,Sahal
+ADG-00154,60.38,8.87,4,Groceries,Rice & Grains,Sahal
+ADG-00154,17.75,2.09,4,Fresh Food,Fresh Dairy,Sahal
+ADG-00155,4.01,0.9,1,Fresh Food,Fresh Dairy,Zaad
+ADG-00155,21.8,5.06,5,Clothing,Fashion Accessories,Zaad
+ADG-00155,13.05,1.31,2,Fresh Food,Vegetables,Zaad
+ADG-00156,299.29,53.98,2,Electronics,Home Appliances,EVC Plus
+ADG-00156,69.38,15.7,3,Clothing,Children's Clothing,EVC Plus
+ADG-00156,16.92,2.24,5,Groceries,Sugar,EVC Plus
+ADG-00157,5.72,1.03,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00157,7.8,0.81,1,Fresh Food,Chicken,EVC Plus
+ADG-00157,6.55,1.11,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00158,92.22,17.04,4,Electronics,Headphones,Zaad
+ADG-00158,4.41,0.64,1,Fresh Food,Chicken,Zaad
+ADG-00158,1.77,0.39,4,Fresh Food,Fresh Herbs,Zaad
+ADG-00159,16.46,1.37,3,Groceries,Pasta,Zaad
+ADG-00159,29.66,4.71,3,Clothing,Children's Clothing,Zaad
+ADG-00159,18.06,4.26,2,Clothing,Men's Clothing,Zaad
+ADG-00160,24.37,2.68,5,Groceries,Sugar,Zaad
+ADG-00160,22.23,4.86,4,Groceries,Sugar,Zaad
+ADG-00160,13.28,2.57,2,Clothing,Bags,Zaad
+ADG-00161,28.62,3.17,5,Clothing,Bags,Zaad
+ADG-00161,11.98,1.06,2,Clothing,Men's Clothing,Zaad
+ADG-00161,9.41,1.45,3,Fresh Food,Vegetables,Zaad
+ADG-00162,67.86,10.27,3,Clothing,Women's Clothing,Cash on Delivery
+ADG-00162,458.37,61.92,5,Electronics,Home Appliances,Cash on Delivery
+ADG-00162,9.99,1.42,1,Clothing,Children's Clothing,Cash on Delivery
+ADG-00163,25.69,3.16,2,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00163,4.95,0.5,1,Fresh Food,Fruits,Cash on Delivery
+ADG-00163,12.08,2.52,2,Groceries,Rice & Grains,Cash on Delivery
+ADG-00164,25.28,2.91,3,Fresh Food,Chicken,Cash on Delivery
+ADG-00164,8.07,1.31,5,Groceries,Sugar,Cash on Delivery
+ADG-00164,87.97,15.61,5,Clothing,Children's Clothing,Cash on Delivery
+ADG-00165,51.28,11.17,3,Fresh Food,Fresh Meat,EVC Plus
+ADG-00165,3.25,0.66,2,Groceries,Milk & Dairy,EVC Plus
+ADG-00165,708.06,133.77,4,Electronics,TV & Audio,EVC Plus
+ADG-00166,124.25,24.59,4,Electronics,Headphones,EVC Plus
+ADG-00166,19.04,3.7,2,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00166,66.02,12.38,4,Clothing,Fashion Accessories,EVC Plus
+ADG-00167,24.49,2.34,5,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00167,31.11,3.4,5,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00167,8.67,1.0,1,Clothing,Children's Clothing,Cash on Delivery
+ADG-00168,28.42,3.61,3,Clothing,Children's Clothing,Cash on Delivery
+ADG-00168,48.72,8.45,1,Clothing,Shoes,Cash on Delivery
+ADG-00168,802.6,128.48,4,Electronics,Mobile Phones,Cash on Delivery
+ADG-00169,14.19,1.48,1,Fresh Food,Chicken,EVC Plus
+ADG-00169,257.08,57.29,4,Electronics,Headphones,EVC Plus
+ADG-00169,91.79,9.99,3,Electronics,Phone Accessories,EVC Plus
+ADG-00170,30.75,2.48,3,Groceries,Cooking Oil,Cash on Delivery
+ADG-00170,59.69,9.45,5,Groceries,Cooking Oil,Cash on Delivery
+ADG-00170,46.87,8.5,2,Clothing,Men's Clothing,Cash on Delivery
+ADG-00171,24.9,2.79,1,Electronics,Home Appliances,EVC Plus
+ADG-00171,23.0,3.79,3,Fresh Food,Fruits,EVC Plus
+ADG-00171,11.24,2.48,2,Groceries,Rice & Grains,EVC Plus
+ADG-00172,1.98,0.17,2,Groceries,Milk & Dairy,Zaad
+ADG-00172,487.64,65.37,5,Electronics,Home Appliances,Zaad
+ADG-00172,104.63,16.58,3,Electronics,Phone Accessories,Zaad
+ADG-00173,49.69,9.76,1,Electronics,Home Appliances,Sahal
+ADG-00173,50.37,5.02,5,Groceries,Rice & Grains,Sahal
+ADG-00173,125.19,15.14,4,Clothing,Men's Clothing,Sahal
+ADG-00174,6.67,0.55,1,Fresh Food,Fruits,Zaad
+ADG-00174,103.49,17.34,4,Clothing,Shoes,Zaad
+ADG-00174,11.31,2.05,2,Fresh Food,Vegetables,Zaad
+ADG-00175,31.6,5.59,5,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00175,30.16,2.98,5,Groceries,Flour,Cash on Delivery
+ADG-00175,9.56,1.07,4,Groceries,Flour,Cash on Delivery
+ADG-00176,99.34,8.57,4,Electronics,Headphones,EVC Plus
+ADG-00176,11.38,0.92,4,Fresh Food,Vegetables,EVC Plus
+ADG-00176,125.35,13.02,5,Clothing,Men's Clothing,EVC Plus
+ADG-00177,16.53,2.53,3,Groceries,Flour,EVC Plus
+ADG-00177,43.42,9.12,4,Electronics,Headphones,EVC Plus
+ADG-00177,161.07,20.94,3,Electronics,Headphones,EVC Plus
+ADG-00178,30.56,5.69,1,Clothing,Men's Clothing,Zaad
+ADG-00178,22.98,2.82,4,Groceries,Water & Beverages,Zaad
+ADG-00178,23.52,3.39,3,Clothing,Children's Clothing,Zaad
+ADG-00179,59.19,10.88,4,Clothing,Fashion Accessories,EVC Plus
+ADG-00179,51.77,4.63,2,Clothing,Men's Clothing,EVC Plus
+ADG-00179,16.31,2.85,1,Electronics,Phone Accessories,EVC Plus
+ADG-00180,14.0,3.05,3,Groceries,Sugar,Cash on Delivery
+ADG-00180,85.56,13.53,2,Electronics,Computer Accessories,Cash on Delivery
+ADG-00180,28.23,5.22,1,Electronics,Home Appliances,Cash on Delivery
+ADG-00181,53.0,12.34,5,Clothing,Bags,Sahal
+ADG-00181,914.86,163.69,5,Electronics,TV & Audio,Sahal
+ADG-00181,4.17,0.78,2,Fresh Food,Fresh Herbs,Sahal
+ADG-00182,12.29,1.29,1,Groceries,Rice & Grains,EVC Plus
+ADG-00182,23.04,3.66,2,Clothing,Shoes,EVC Plus
+ADG-00182,4.3,0.72,1,Groceries,Milk & Dairy,EVC Plus
+ADG-00183,73.3,12.58,4,Clothing,Men's Clothing,EVC Plus
+ADG-00183,10.32,2.44,4,Groceries,Pasta,EVC Plus
+ADG-00183,17.1,1.47,1,Clothing,Men's Clothing,EVC Plus
+ADG-00184,104.69,23.28,5,Clothing,Bags,EVC Plus
+ADG-00184,15.27,2.11,4,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00184,18.61,3.77,4,Groceries,Tea & Coffee,EVC Plus
+ADG-00185,25.58,5.15,4,Clothing,Children's Clothing,Bank Transfer
+ADG-00185,15.09,3.54,3,Groceries,Water & Beverages,Bank Transfer
+ADG-00185,0.56,0.06,1,Groceries,Water & Beverages,Bank Transfer
+ADG-00186,4.66,1.01,2,Groceries,Tea & Coffee,EVC Plus
+ADG-00186,6.56,0.96,3,Groceries,Tea & Coffee,EVC Plus
+ADG-00186,84.36,18.79,5,Electronics,Computer Accessories,EVC Plus
+ADG-00187,3.65,0.32,1,Groceries,Pasta,EVC Plus
+ADG-00187,934.96,191.64,4,Electronics,TV & Audio,EVC Plus
+ADG-00187,102.51,21.57,5,Electronics,Computer Accessories,EVC Plus
+ADG-00188,52.81,7.48,3,Clothing,Bags,EVC Plus
+ADG-00188,55.4,12.97,2,Electronics,Computer Accessories,EVC Plus
+ADG-00188,75.93,13.39,2,Electronics,Home Appliances,EVC Plus
+ADG-00189,68.39,15.71,3,Clothing,Bags,Zaad
+ADG-00189,10.21,1.29,2,Fresh Food,Vegetables,Zaad
+ADG-00189,7.86,1.45,2,Fresh Food,Fresh Herbs,Zaad
+ADG-00190,8.78,1.77,3,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00190,104.55,20.24,5,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00190,80.81,11.93,3,Clothing,Bags,EVC Plus
+ADG-00191,2.64,0.24,2,Groceries,Sugar,Cash on Delivery
+ADG-00191,32.65,3.38,3,Groceries,Cooking Oil,Cash on Delivery
+ADG-00191,12.3,1.05,2,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00192,17.5,3.48,5,Fresh Food,Fresh Herbs,Zaad
+ADG-00192,31.7,6.59,5,Fresh Food,Vegetables,Zaad
+ADG-00192,32.8,7.64,4,Groceries,Rice & Grains,Zaad
+ADG-00193,175.14,19.7,1,Electronics,Mobile Phones,Zaad
+ADG-00193,276.99,53.39,2,Electronics,Home Appliances,Zaad
+ADG-00193,117.31,13.07,5,Clothing,Bags,Zaad
+ADG-00194,0.99,0.11,1,Fresh Food,Fresh Herbs,Card
+ADG-00194,8.0,1.35,1,Fresh Food,Chicken,Card
+ADG-00194,2.98,0.58,1,Groceries,Milk & Dairy,Card
+ADG-00195,2.95,0.68,5,Groceries,Water & Beverages,Zaad
+ADG-00195,6.35,1.09,3,Fresh Food,Fresh Herbs,Zaad
+ADG-00195,12.46,2.9,3,Fresh Food,Fresh Dairy,Zaad
+ADG-00196,97.86,14.15,4,Clothing,Women's Clothing,Cash on Delivery
+ADG-00196,8.55,1.09,3,Fresh Food,Vegetables,Cash on Delivery
+ADG-00196,685.47,116.4,5,Electronics,TV & Audio,Cash on Delivery
+ADG-00197,6.68,1.22,4,Groceries,Water & Beverages,EVC Plus
+ADG-00197,24.84,3.26,1,Electronics,Phone Accessories,EVC Plus
+ADG-00197,359.61,70.42,4,Electronics,Mobile Phones,EVC Plus
+ADG-00198,104.3,15.78,5,Clothing,Children's Clothing,Zaad
+ADG-00198,19.96,4.63,3,Groceries,Tea & Coffee,Zaad
+ADG-00198,5.37,0.97,1,Groceries,Rice & Grains,Zaad
+ADG-00199,170.89,37.7,5,Clothing,Women's Clothing,Bank Transfer
+ADG-00199,43.1,4.51,1,Clothing,Shoes,Bank Transfer
+ADG-00199,4.93,0.44,1,Fresh Food,Fresh Meat,Bank Transfer
+ADG-00200,10.32,1.57,3,Fresh Food,Vegetables,EVC Plus
+ADG-00200,11.57,1.14,1,Fresh Food,Fresh Meat,EVC Plus
+ADG-00200,6.59,1.42,5,Groceries,Flour,EVC Plus
+ADG-00201,5.74,1.16,5,Groceries,Milk & Dairy,Card
+ADG-00201,8.64,1.43,1,Fresh Food,Chicken,Card
+ADG-00201,13.85,2.51,5,Groceries,Sugar,Card
+ADG-00202,990.42,101.64,5,Electronics,Mobile Phones,EVC Plus
+ADG-00202,21.43,2.01,5,Groceries,Sugar,EVC Plus
+ADG-00202,5.3,0.97,2,Groceries,Water & Beverages,EVC Plus
+ADG-00203,50.91,5.66,5,Groceries,Tea & Coffee,EVC Plus
+ADG-00203,46.9,7.88,5,Groceries,Rice & Grains,EVC Plus
+ADG-00203,5.06,0.99,3,Groceries,Flour,EVC Plus
+ADG-00204,1.34,0.24,2,Fresh Food,Fresh Herbs,Zaad
+ADG-00204,134.75,24.07,4,Electronics,Headphones,Zaad
+ADG-00204,46.85,9.8,5,Groceries,Cooking Oil,Zaad
+ADG-00205,17.67,3.23,2,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00205,8.35,1.11,2,Groceries,Water & Beverages,Cash on Delivery
+ADG-00205,38.54,6.09,3,Fresh Food,Chicken,Cash on Delivery
+ADG-00206,92.28,9.45,3,Clothing,Men's Clothing,Sahal
+ADG-00206,19.0,4.23,1,Fresh Food,Fresh Meat,Sahal
+ADG-00206,15.0,2.59,1,Clothing,Fashion Accessories,Sahal
+ADG-00207,455.54,109.24,3,Electronics,TV & Audio,Zaad
+ADG-00207,6.39,0.74,2,Fresh Food,Fresh Dairy,Zaad
+ADG-00207,12.43,1.99,3,Clothing,Fashion Accessories,Zaad
+ADG-00208,17.08,3.57,2,Fresh Food,Fruits,EVC Plus
+ADG-00208,6.9,0.73,5,Fresh Food,Vegetables,EVC Plus
+ADG-00208,33.96,5.34,2,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00209,2.63,0.37,2,Groceries,Pasta,Zaad
+ADG-00209,54.92,7.57,5,Groceries,Tea & Coffee,Zaad
+ADG-00209,2.56,0.47,1,Fresh Food,Chicken,Zaad
+ADG-00210,47.19,8.08,3,Fresh Food,Fresh Meat,Card
+ADG-00210,30.68,6.86,3,Fresh Food,Chicken,Card
+ADG-00210,31.18,3.61,4,Groceries,Milk & Dairy,Card
+ADG-00211,82.58,18.33,4,Clothing,Children's Clothing,Cash on Delivery
+ADG-00211,16.61,1.53,4,Groceries,Cooking Oil,Cash on Delivery
+ADG-00211,24.71,3.41,2,Clothing,Women's Clothing,Cash on Delivery
+ADG-00212,13.59,2.13,1,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00212,9.17,0.8,4,Groceries,Cooking Oil,Cash on Delivery
+ADG-00212,10.29,0.89,2,Fresh Food,Vegetables,Cash on Delivery
+ADG-00213,8.75,1.27,2,Groceries,Milk & Dairy,EVC Plus
+ADG-00213,71.25,14.0,1,Electronics,Computer Accessories,EVC Plus
+ADG-00213,36.95,8.83,2,Clothing,Men's Clothing,EVC Plus
+ADG-00214,9.28,1.61,5,Groceries,Sugar,EVC Plus
+ADG-00214,58.07,11.37,5,Clothing,Bags,EVC Plus
+ADG-00214,51.34,5.99,5,Fresh Food,Chicken,EVC Plus
+ADG-00215,52.28,8.4,5,Groceries,Tea & Coffee,EVC Plus
+ADG-00215,5.21,0.81,5,Fresh Food,Vegetables,EVC Plus
+ADG-00215,26.16,2.58,5,Fresh Food,Fruits,EVC Plus
+ADG-00216,227.85,46.48,1,Electronics,TV & Audio,Cash on Delivery
+ADG-00216,57.04,4.96,4,Clothing,Bags,Cash on Delivery
+ADG-00216,25.52,3.6,4,Fresh Food,Vegetables,Cash on Delivery
+ADG-00217,79.4,17.91,4,Fresh Food,Fresh Meat,Zaad
+ADG-00217,6.4,1.24,3,Groceries,Sugar,Zaad
+ADG-00217,39.73,3.22,5,Clothing,Bags,Zaad
+ADG-00218,46.43,4.86,4,Clothing,Children's Clothing,EVC Plus
+ADG-00218,65.86,9.73,3,Clothing,Children's Clothing,EVC Plus
+ADG-00218,78.44,11.46,4,Fresh Food,Fresh Meat,EVC Plus
+ADG-00219,17.83,3.07,3,Groceries,Pasta,EVC Plus
+ADG-00219,96.37,17.88,2,Clothing,Shoes,EVC Plus
+ADG-00219,25.43,4.1,2,Clothing,Shoes,EVC Plus
+ADG-00220,15.17,2.36,1,Groceries,Rice & Grains,EVC Plus
+ADG-00220,2.93,0.41,1,Fresh Food,Fruits,EVC Plus
+ADG-00220,14.97,2.16,4,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00221,24.49,3.68,2,Groceries,Rice & Grains,Sahal
+ADG-00221,1.5,0.26,2,Groceries,Milk & Dairy,Sahal
+ADG-00221,8.03,0.69,5,Fresh Food,Vegetables,Sahal
+ADG-00222,544.33,74.3,3,Electronics,Mobile Phones,Sahal
+ADG-00222,25.67,5.08,2,Fresh Food,Fish & Seafood,Sahal
+ADG-00222,14.96,3.18,5,Groceries,Flour,Sahal
+ADG-00223,7.07,1.66,3,Fresh Food,Fresh Dairy,Bank Transfer
+ADG-00223,10.33,1.12,5,Fresh Food,Chicken,Bank Transfer
+ADG-00223,12.56,1.69,1,Fresh Food,Fish & Seafood,Bank Transfer
+ADG-00224,443.9,66.96,5,Electronics,TV & Audio,Sahal
+ADG-00224,25.21,5.89,2,Fresh Food,Chicken,Sahal
+ADG-00224,70.34,11.05,5,Fresh Food,Chicken,Sahal
+ADG-00225,10.12,1.18,2,Fresh Food,Fresh Dairy,Sahal
+ADG-00225,16.77,3.22,5,Groceries,Water & Beverages,Sahal
+ADG-00225,3.49,0.7,1,Groceries,Milk & Dairy,Sahal
+ADG-00226,10.87,1.25,4,Fresh Food,Vegetables,EVC Plus
+ADG-00226,8.28,0.93,2,Fresh Food,Vegetables,EVC Plus
+ADG-00226,17.63,3.77,2,Clothing,Children's Clothing,EVC Plus
+ADG-00227,7.44,1.4,1,Groceries,Flour,EVC Plus
+ADG-00227,24.11,4.02,1,Clothing,Bags,EVC Plus
+ADG-00227,12.31,1.95,3,Groceries,Pasta,EVC Plus
+ADG-00228,13.41,1.55,5,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00228,40.36,6.32,5,Fresh Food,Fruits,EVC Plus
+ADG-00228,31.44,5.97,3,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00229,205.63,39.13,5,Electronics,Computer Accessories,EVC Plus
+ADG-00229,29.56,3.9,4,Groceries,Tea & Coffee,EVC Plus
+ADG-00229,30.14,3.55,2,Fresh Food,Fresh Meat,EVC Plus
+ADG-00230,19.79,3.8,4,Fresh Food,Chicken,Cash on Delivery
+ADG-00230,10.71,1.17,4,Fresh Food,Fresh Dairy,Cash on Delivery
+ADG-00230,8.93,1.86,1,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00231,66.4,13.16,2,Clothing,Women's Clothing,Zaad
+ADG-00231,8.89,0.9,2,Fresh Food,Fruits,Zaad
+ADG-00231,232.23,30.31,5,Electronics,Computer Accessories,Zaad
+ADG-00232,14.33,1.52,4,Groceries,Rice & Grains,Cash on Delivery
+ADG-00232,27.17,2.59,4,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00232,34.7,5.87,3,Clothing,Children's Clothing,Cash on Delivery
+ADG-00233,21.21,4.97,3,Groceries,Flour,Cash on Delivery
+ADG-00233,19.85,3.73,3,Groceries,Cooking Oil,Cash on Delivery
+ADG-00233,14.37,2.03,4,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00234,10.46,2.39,2,Fresh Food,Vegetables,Zaad
+ADG-00234,53.45,12.03,5,Fresh Food,Fish & Seafood,Zaad
+ADG-00234,4.17,0.77,2,Groceries,Water & Beverages,Zaad
+ADG-00235,14.22,2.32,3,Groceries,Pasta,Zaad
+ADG-00235,13.75,1.38,2,Fresh Food,Vegetables,Zaad
+ADG-00235,2.08,0.3,1,Groceries,Milk & Dairy,Zaad
+ADG-00236,134.99,27.45,5,Electronics,Home Appliances,EVC Plus
+ADG-00236,2.92,0.31,1,Fresh Food,Fruits,EVC Plus
+ADG-00236,56.34,11.16,3,Clothing,Shoes,EVC Plus
+ADG-00237,2.46,0.34,1,Groceries,Cooking Oil,Zaad
+ADG-00237,586.99,97.73,4,Electronics,Home Appliances,Zaad
+ADG-00237,11.7,2.24,2,Groceries,Pasta,Zaad
+ADG-00238,9.55,1.74,5,Fresh Food,Fresh Herbs,Sahal
+ADG-00238,59.49,12.42,4,Fresh Food,Fresh Meat,Sahal
+ADG-00238,34.86,4.48,4,Fresh Food,Fresh Meat,Sahal
+ADG-00239,47.25,7.83,3,Clothing,Women's Clothing,Card
+ADG-00239,88.33,17.89,4,Clothing,Shoes,Card
+ADG-00239,49.84,8.36,2,Clothing,Bags,Card
+ADG-00240,209.95,40.81,4,Electronics,Home Appliances,EVC Plus
+ADG-00240,40.72,6.01,2,Clothing,Shoes,EVC Plus
+ADG-00240,16.09,2.66,3,Groceries,Milk & Dairy,EVC Plus
+ADG-00241,3.91,0.38,2,Groceries,Flour,EVC Plus
+ADG-00241,35.42,5.62,3,Fresh Food,Chicken,EVC Plus
+ADG-00241,14.61,1.22,1,Groceries,Cooking Oil,EVC Plus
+ADG-00242,2.16,0.22,1,Groceries,Pasta,Card
+ADG-00242,39.42,8.2,4,Fresh Food,Fresh Meat,Card
+ADG-00242,62.93,13.53,1,Electronics,Home Appliances,Card
+ADG-00243,4.26,0.46,1,Groceries,Sugar,EVC Plus
+ADG-00243,220.84,21.98,4,Electronics,Headphones,EVC Plus
+ADG-00243,128.89,19.45,4,Clothing,Women's Clothing,EVC Plus
+ADG-00244,4.13,0.98,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00244,11.29,1.19,3,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00244,51.67,6.23,5,Clothing,Fashion Accessories,EVC Plus
+ADG-00245,35.14,4.14,2,Groceries,Rice & Grains,Sahal
+ADG-00245,16.05,2.79,2,Fresh Food,Fruits,Sahal
+ADG-00245,7.76,1.34,1,Fresh Food,Vegetables,Sahal
+ADG-00246,96.62,11.57,3,Clothing,Women's Clothing,Card
+ADG-00246,7.76,1.82,5,Fresh Food,Fresh Herbs,Card
+ADG-00246,15.67,1.64,1,Clothing,Men's Clothing,Card
+ADG-00247,35.4,7.3,3,Groceries,Tea & Coffee,EVC Plus
+ADG-00247,18.01,2.53,2,Clothing,Shoes,EVC Plus
+ADG-00247,14.19,2.13,1,Clothing,Children's Clothing,EVC Plus
+ADG-00248,32.6,6.43,5,Groceries,Cooking Oil,Zaad
+ADG-00248,8.9,1.35,1,Groceries,Cooking Oil,Zaad
+ADG-00248,49.06,10.02,3,Clothing,Bags,Zaad
+ADG-00249,153.52,31.34,5,Clothing,Men's Clothing,Cash on Delivery
+ADG-00249,33.67,3.72,5,Groceries,Flour,Cash on Delivery
+ADG-00249,40.65,5.35,2,Clothing,Bags,Cash on Delivery
+ADG-00250,6.85,0.69,1,Groceries,Flour,EVC Plus
+ADG-00250,18.53,1.78,1,Electronics,Phone Accessories,EVC Plus
+ADG-00250,19.79,3.25,4,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00251,44.48,3.65,5,Groceries,Tea & Coffee,EVC Plus
+ADG-00251,299.38,63.81,4,Electronics,Computer Accessories,EVC Plus
+ADG-00251,1.64,0.33,1,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00252,64.87,5.61,5,Clothing,Men's Clothing,EVC Plus
+ADG-00252,7.58,1.77,1,Groceries,Milk & Dairy,EVC Plus
+ADG-00252,26.19,2.9,5,Groceries,Tea & Coffee,EVC Plus
+ADG-00253,30.34,4.44,5,Fresh Food,Vegetables,Cash on Delivery
+ADG-00253,17.22,2.55,4,Groceries,Water & Beverages,Cash on Delivery
+ADG-00253,36.1,4.84,5,Groceries,Cooking Oil,Cash on Delivery
+ADG-00254,322.57,42.56,5,Electronics,Headphones,Zaad
+ADG-00254,23.83,3.14,4,Fresh Food,Fresh Dairy,Zaad
+ADG-00254,37.69,8.6,4,Groceries,Tea & Coffee,Zaad
+ADG-00255,80.1,6.85,4,Electronics,Home Appliances,Cash on Delivery
+ADG-00255,20.81,4.63,5,Groceries,Rice & Grains,Cash on Delivery
+ADG-00255,20.83,1.74,2,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00256,788.47,135.19,5,Electronics,TV & Audio,EVC Plus
+ADG-00256,5.34,0.65,3,Groceries,Pasta,EVC Plus
+ADG-00256,22.4,2.87,2,Electronics,Phone Accessories,EVC Plus
+ADG-00257,5.87,1.21,1,Fresh Food,Vegetables,Cash on Delivery
+ADG-00257,27.48,2.36,5,Groceries,Flour,Cash on Delivery
+ADG-00257,44.67,10.16,1,Clothing,Shoes,Cash on Delivery
+ADG-00258,563.73,55.97,4,Electronics,Home Appliances,Sahal
+ADG-00258,84.29,15.29,5,Clothing,Fashion Accessories,Sahal
+ADG-00258,16.3,2.14,3,Fresh Food,Fruits,Sahal
+ADG-00259,3.11,0.61,2,Groceries,Tea & Coffee,Card
+ADG-00259,50.27,4.75,5,Fresh Food,Chicken,Card
+ADG-00259,7.55,1.01,4,Fresh Food,Fresh Dairy,Card
+ADG-00260,11.77,1.76,1,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00260,100.06,15.82,4,Clothing,Women's Clothing,Cash on Delivery
+ADG-00260,134.72,26.64,5,Clothing,Women's Clothing,Cash on Delivery
+ADG-00261,15.33,2.64,3,Groceries,Sugar,Sahal
+ADG-00261,12.77,1.41,4,Groceries,Sugar,Sahal
+ADG-00261,3.15,0.34,1,Fresh Food,Fresh Herbs,Sahal
+ADG-00262,14.94,1.75,1,Fresh Food,Chicken,EVC Plus
+ADG-00262,9.82,0.87,1,Clothing,Women's Clothing,EVC Plus
+ADG-00262,10.32,1.97,3,Electronics,Phone Accessories,EVC Plus
+ADG-00263,7.22,1.2,3,Fresh Food,Fruits,Zaad
+ADG-00263,20.61,4.06,5,Groceries,Milk & Dairy,Zaad
+ADG-00263,45.31,8.44,4,Groceries,Rice & Grains,Zaad
+ADG-00264,12.84,2.3,2,Groceries,Milk & Dairy,EVC Plus
+ADG-00264,8.22,1.01,1,Groceries,Rice & Grains,EVC Plus
+ADG-00264,47.49,3.94,3,Clothing,Fashion Accessories,EVC Plus
+ADG-00265,34.3,3.29,5,Groceries,Sugar,EVC Plus
+ADG-00265,4.78,1.12,2,Groceries,Flour,EVC Plus
+ADG-00265,0.45,0.1,1,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00266,0.74,0.14,2,Fresh Food,Fresh Herbs,Sahal
+ADG-00266,49.82,11.79,2,Fresh Food,Fresh Meat,Sahal
+ADG-00266,48.18,10.72,3,Groceries,Rice & Grains,Sahal
+ADG-00267,16.18,1.52,4,Groceries,Water & Beverages,Card
+ADG-00267,17.64,3.35,5,Fresh Food,Fresh Herbs,Card
+ADG-00267,22.21,2.89,2,Fresh Food,Fish & Seafood,Card
+ADG-00268,10.65,1.84,2,Fresh Food,Vegetables,Zaad
+ADG-00268,33.01,6.37,2,Clothing,Women's Clothing,Zaad
+ADG-00268,31.87,7.53,4,Fresh Food,Vegetables,Zaad
+ADG-00269,6.45,1.42,2,Groceries,Flour,EVC Plus
+ADG-00269,96.74,12.43,4,Clothing,Children's Clothing,EVC Plus
+ADG-00269,13.29,1.46,3,Clothing,Fashion Accessories,EVC Plus
+ADG-00270,23.76,2.78,5,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00270,9.81,2.01,3,Groceries,Rice & Grains,Cash on Delivery
+ADG-00270,5.76,0.82,3,Groceries,Pasta,Cash on Delivery
+ADG-00271,5.49,1.29,1,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00271,233.02,55.49,2,Electronics,Home Appliances,Cash on Delivery
+ADG-00271,65.63,15.6,2,Clothing,Men's Clothing,Cash on Delivery
+ADG-00272,56.19,11.47,2,Clothing,Shoes,Card
+ADG-00272,21.28,3.04,4,Fresh Food,Fresh Dairy,Card
+ADG-00272,751.37,137.22,5,Electronics,TV & Audio,Card
+ADG-00273,5.39,0.64,1,Groceries,Pasta,Bank Transfer
+ADG-00273,2.36,0.38,1,Fresh Food,Fresh Herbs,Bank Transfer
+ADG-00273,6.39,0.92,2,Fresh Food,Fruits,Bank Transfer
+ADG-00274,31.75,2.82,3,Fresh Food,Chicken,EVC Plus
+ADG-00274,26.76,4.07,4,Fresh Food,Vegetables,EVC Plus
+ADG-00274,56.72,13.05,2,Clothing,Men's Clothing,EVC Plus
+ADG-00275,14.19,2.17,4,Fresh Food,Fresh Meat,Zaad
+ADG-00275,23.54,3.1,4,Electronics,Phone Accessories,Zaad
+ADG-00275,26.99,2.69,2,Clothing,Fashion Accessories,Zaad
+ADG-00276,35.95,7.06,5,Fresh Food,Fruits,EVC Plus
+ADG-00276,232.83,32.81,2,Electronics,TV & Audio,EVC Plus
+ADG-00276,111.49,24.31,5,Clothing,Children's Clothing,EVC Plus
+ADG-00277,27.72,5.46,4,Groceries,Rice & Grains,Bank Transfer
+ADG-00277,29.4,2.97,2,Electronics,Headphones,Bank Transfer
+ADG-00277,3.94,0.85,1,Groceries,Milk & Dairy,Bank Transfer
+ADG-00278,10.07,1.87,2,Fresh Food,Chicken,EVC Plus
+ADG-00278,10.42,0.84,1,Fresh Food,Chicken,EVC Plus
+ADG-00278,219.16,46.29,5,Electronics,Headphones,EVC Plus
+ADG-00279,7.76,1.68,3,Groceries,Rice & Grains,EVC Plus
+ADG-00279,39.83,3.75,3,Clothing,Bags,EVC Plus
+ADG-00279,21.47,3.82,2,Groceries,Cooking Oil,EVC Plus
+ADG-00280,169.67,14.55,5,Electronics,Computer Accessories,Zaad
+ADG-00280,68.54,14.48,3,Clothing,Children's Clothing,Zaad
+ADG-00280,12.32,1.25,1,Clothing,Bags,Zaad
+ADG-00281,11.3,1.28,5,Groceries,Sugar,EVC Plus
+ADG-00281,24.27,4.29,4,Groceries,Flour,EVC Plus
+ADG-00281,26.5,5.71,3,Clothing,Fashion Accessories,EVC Plus
+ADG-00282,61.85,11.03,3,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00282,8.49,0.92,4,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00282,11.77,0.94,3,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00283,16.15,3.87,2,Fresh Food,Fruits,EVC Plus
+ADG-00283,45.99,8.37,3,Fresh Food,Fresh Meat,EVC Plus
+ADG-00283,11.4,1.04,3,Groceries,Tea & Coffee,EVC Plus
+ADG-00284,1.68,0.22,1,Fresh Food,Fresh Dairy,Zaad
+ADG-00284,106.21,22.64,5,Fresh Food,Fish & Seafood,Zaad
+ADG-00284,22.09,4.59,4,Groceries,Water & Beverages,Zaad
+ADG-00285,14.4,2.39,4,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00285,6.01,0.77,1,Groceries,Sugar,Cash on Delivery
+ADG-00285,76.27,8.64,5,Clothing,Children's Clothing,Cash on Delivery
+ADG-00286,24.36,3.04,1,Clothing,Children's Clothing,Zaad
+ADG-00286,30.27,5.19,5,Groceries,Sugar,Zaad
+ADG-00286,19.43,3.89,1,Fresh Food,Fish & Seafood,Zaad
+ADG-00287,28.56,3.98,4,Groceries,Flour,Zaad
+ADG-00287,30.05,3.25,2,Clothing,Children's Clothing,Zaad
+ADG-00287,18.34,2.77,2,Fresh Food,Fruits,Zaad
+ADG-00288,27.77,4.37,2,Electronics,Phone Accessories,Cash on Delivery
+ADG-00288,48.5,10.65,3,Electronics,Headphones,Cash on Delivery
+ADG-00288,20.26,1.74,2,Clothing,Bags,Cash on Delivery
+ADG-00289,5.65,0.99,1,Groceries,Milk & Dairy,Bank Transfer
+ADG-00289,1.52,0.31,1,Groceries,Pasta,Bank Transfer
+ADG-00289,138.77,25.29,5,Clothing,Men's Clothing,Bank Transfer
+ADG-00290,13.48,2.75,3,Groceries,Milk & Dairy,Zaad
+ADG-00290,14.61,1.44,2,Clothing,Children's Clothing,Zaad
+ADG-00290,285.05,47.55,5,Electronics,TV & Audio,Zaad
+ADG-00291,11.68,1.07,5,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00291,63.8,6.43,5,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00291,0.69,0.06,1,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00292,13.89,1.85,5,Groceries,Pasta,Sahal
+ADG-00292,19.9,1.89,4,Groceries,Flour,Sahal
+ADG-00292,14.22,1.84,4,Clothing,Fashion Accessories,Sahal
+ADG-00293,13.86,2.48,2,Fresh Food,Vegetables,Zaad
+ADG-00293,221.9,41.37,2,Electronics,Home Appliances,Zaad
+ADG-00293,56.95,5.15,4,Clothing,Children's Clothing,Zaad
+ADG-00294,5.39,0.73,2,Fresh Food,Fresh Dairy,Zaad
+ADG-00294,10.71,2.08,1,Fresh Food,Fish & Seafood,Zaad
+ADG-00294,14.19,2.05,3,Groceries,Flour,Zaad
+ADG-00295,43.01,6.08,2,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00295,17.93,4.25,5,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00295,91.35,9.84,5,Fresh Food,Fresh Meat,EVC Plus
+ADG-00296,76.94,7.56,5,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00296,25.74,3.89,5,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00296,4.59,0.87,1,Groceries,Sugar,Cash on Delivery
+ADG-00297,5.48,0.56,1,Groceries,Rice & Grains,Cash on Delivery
+ADG-00297,5.54,1.03,1,Fresh Food,Fresh Dairy,Cash on Delivery
+ADG-00297,66.17,10.03,4,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00298,23.53,5.33,4,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00298,166.47,26.91,1,Electronics,TV & Audio,Cash on Delivery
+ADG-00298,11.75,1.97,1,Clothing,Children's Clothing,Cash on Delivery
+ADG-00299,22.09,4.83,1,Clothing,Children's Clothing,Sahal
+ADG-00299,15.81,2.29,3,Groceries,Sugar,Sahal
+ADG-00299,7.91,0.87,2,Fresh Food,Vegetables,Sahal
+ADG-00300,119.74,22.42,3,Clothing,Women's Clothing,EVC Plus
+ADG-00300,2.01,0.45,1,Groceries,Flour,EVC Plus
+ADG-00300,10.67,2.23,1,Clothing,Women's Clothing,EVC Plus
+ADG-00301,39.69,8.38,5,Fresh Food,Chicken,Card
+ADG-00301,7.14,0.58,2,Fresh Food,Vegetables,Card
+ADG-00301,5.87,0.72,2,Fresh Food,Fresh Herbs,Card
+ADG-00302,48.66,6.76,5,Groceries,Rice & Grains,EVC Plus
+ADG-00302,0.83,0.16,1,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00302,149.86,24.54,4,Electronics,Headphones,EVC Plus
+ADG-00303,32.93,4.28,5,Groceries,Flour,Sahal
+ADG-00303,23.69,3.67,5,Groceries,Water & Beverages,Sahal
+ADG-00303,61.37,9.04,5,Fresh Food,Chicken,Sahal
+ADG-00304,12.27,2.22,5,Groceries,Milk & Dairy,EVC Plus
+ADG-00304,15.47,1.96,1,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00304,58.63,5.88,3,Clothing,Men's Clothing,EVC Plus
+ADG-00305,20.8,1.71,3,Groceries,Milk & Dairy,Zaad
+ADG-00305,58.03,10.76,5,Groceries,Cooking Oil,Zaad
+ADG-00305,18.98,2.24,3,Fresh Food,Vegetables,Zaad
+ADG-00306,63.14,11.07,1,Electronics,Headphones,Cash on Delivery
+ADG-00306,176.83,20.88,4,Clothing,Shoes,Cash on Delivery
+ADG-00306,2.16,0.43,2,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00307,10.03,1.44,1,Clothing,Men's Clothing,Cash on Delivery
+ADG-00307,34.07,4.85,4,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00307,2.73,0.57,1,Groceries,Sugar,Cash on Delivery
+ADG-00308,15.01,2.48,1,Electronics,Computer Accessories,Sahal
+ADG-00308,18.65,3.44,4,Fresh Food,Fresh Dairy,Sahal
+ADG-00308,19.55,2.36,3,Groceries,Milk & Dairy,Sahal
+ADG-00309,6.03,1.05,2,Fresh Food,Fresh Herbs,Card
+ADG-00309,4.17,0.34,2,Groceries,Water & Beverages,Card
+ADG-00309,3.88,0.64,1,Groceries,Flour,Card
+ADG-00310,3.7,0.32,3,Fresh Food,Fresh Herbs,Zaad
+ADG-00310,33.52,7.16,5,Fresh Food,Fruits,Zaad
+ADG-00310,58.98,5.85,1,Electronics,Computer Accessories,Zaad
+ADG-00311,29.1,3.19,5,Fresh Food,Fresh Dairy,Zaad
+ADG-00311,17.49,3.25,3,Groceries,Cooking Oil,Zaad
+ADG-00311,14.54,2.77,3,Groceries,Pasta,Zaad
+ADG-00312,19.32,2.73,3,Groceries,Flour,EVC Plus
+ADG-00312,51.87,6.35,3,Groceries,Rice & Grains,EVC Plus
+ADG-00312,21.09,2.29,2,Fresh Food,Chicken,EVC Plus
+ADG-00313,9.37,0.91,2,Groceries,Sugar,EVC Plus
+ADG-00313,3.77,0.34,1,Fresh Food,Fresh Meat,EVC Plus
+ADG-00313,50.14,5.21,1,Clothing,Shoes,EVC Plus
+ADG-00314,108.73,20.88,4,Electronics,Computer Accessories,Zaad
+ADG-00314,145.81,33.59,1,Electronics,TV & Audio,Zaad
+ADG-00314,55.27,11.33,4,Fresh Food,Chicken,Zaad
+ADG-00315,3.84,0.88,1,Groceries,Pasta,Cash on Delivery
+ADG-00315,5.35,0.97,3,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00315,415.68,97.16,3,Electronics,Mobile Phones,Cash on Delivery
+ADG-00316,15.42,1.33,2,Clothing,Children's Clothing,Cash on Delivery
+ADG-00316,16.97,3.79,3,Fresh Food,Vegetables,Cash on Delivery
+ADG-00316,19.47,3.53,4,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00317,29.08,4.14,5,Groceries,Rice & Grains,Zaad
+ADG-00317,29.98,7.03,3,Clothing,Fashion Accessories,Zaad
+ADG-00317,15.18,2.03,1,Clothing,Men's Clothing,Zaad
+ADG-00318,8.72,1.51,5,Groceries,Pasta,Bank Transfer
+ADG-00318,261.11,21.69,2,Electronics,Mobile Phones,Bank Transfer
+ADG-00318,87.18,16.02,1,Electronics,TV & Audio,Bank Transfer
+ADG-00319,13.04,1.4,1,Fresh Food,Fresh Meat,EVC Plus
+ADG-00319,1.69,0.3,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00319,8.98,1.88,2,Fresh Food,Fruits,EVC Plus
+ADG-00320,38.62,7.99,3,Groceries,Cooking Oil,Zaad
+ADG-00320,26.78,2.66,2,Clothing,Bags,Zaad
+ADG-00320,10.36,1.75,2,Groceries,Sugar,Zaad
+ADG-00321,124.99,26.95,2,Electronics,Mobile Phones,EVC Plus
+ADG-00321,2.19,0.35,2,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00321,11.19,1.96,1,Groceries,Cooking Oil,EVC Plus
+ADG-00322,35.38,6.45,2,Clothing,Shoes,EVC Plus
+ADG-00322,30.27,5.38,2,Fresh Food,Chicken,EVC Plus
+ADG-00322,39.83,3.75,4,Groceries,Cooking Oil,EVC Plus
+ADG-00323,13.29,3.16,2,Fresh Food,Fish & Seafood,Zaad
+ADG-00323,661.46,157.35,3,Electronics,TV & Audio,Zaad
+ADG-00323,11.74,1.3,2,Fresh Food,Chicken,Zaad
+ADG-00324,0.72,0.1,1,Fresh Food,Vegetables,Cash on Delivery
+ADG-00324,15.38,3.42,3,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00324,9.28,1.0,1,Fresh Food,Fruits,Cash on Delivery
+ADG-00325,14.65,2.56,2,Fresh Food,Fruits,EVC Plus
+ADG-00325,10.59,1.03,3,Groceries,Tea & Coffee,EVC Plus
+ADG-00325,42.27,5.92,4,Groceries,Tea & Coffee,EVC Plus
+ADG-00326,14.47,1.49,1,Fresh Food,Chicken,Sahal
+ADG-00326,140.71,14.33,2,Electronics,Home Appliances,Sahal
+ADG-00326,52.83,5.94,3,Clothing,Fashion Accessories,Sahal
+ADG-00327,27.29,5.9,3,Clothing,Men's Clothing,Sahal
+ADG-00327,5.98,0.76,3,Fresh Food,Vegetables,Sahal
+ADG-00327,73.06,15.84,5,Groceries,Cooking Oil,Sahal
+ADG-00328,71.61,15.32,2,Clothing,Shoes,Zaad
+ADG-00328,4.97,0.74,2,Groceries,Sugar,Zaad
+ADG-00328,68.39,10.04,5,Groceries,Cooking Oil,Zaad
+ADG-00329,52.1,8.6,5,Electronics,Computer Accessories,Sahal
+ADG-00329,3.71,0.44,1,Fresh Food,Fresh Dairy,Sahal
+ADG-00329,38.08,3.85,4,Fresh Food,Fruits,Sahal
+ADG-00330,19.39,2.5,1,Clothing,Men's Clothing,EVC Plus
+ADG-00330,28.05,4.29,5,Clothing,Bags,EVC Plus
+ADG-00330,19.84,4.35,4,Clothing,Fashion Accessories,EVC Plus
+ADG-00331,16.55,3.15,1,Clothing,Men's Clothing,Zaad
+ADG-00331,78.25,15.0,4,Fresh Food,Fresh Meat,Zaad
+ADG-00331,35.93,3.34,2,Fresh Food,Fish & Seafood,Zaad
+ADG-00332,10.76,1.05,3,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00332,9.95,1.08,1,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00332,36.05,4.06,5,Fresh Food,Fruits,EVC Plus
+ADG-00333,12.11,2.43,4,Fresh Food,Fresh Herbs,Zaad
+ADG-00333,124.46,25.11,2,Electronics,Computer Accessories,Zaad
+ADG-00333,28.01,3.48,5,Groceries,Milk & Dairy,Zaad
+ADG-00334,46.87,4.67,5,Fresh Food,Chicken,EVC Plus
+ADG-00334,81.96,12.48,5,Clothing,Fashion Accessories,EVC Plus
+ADG-00334,1.0,0.22,1,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00335,23.04,2.13,3,Fresh Food,Vegetables,Cash on Delivery
+ADG-00335,8.95,1.97,2,Groceries,Flour,Cash on Delivery
+ADG-00335,1.38,0.32,1,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00336,49.31,4.11,4,Fresh Food,Chicken,Cash on Delivery
+ADG-00336,30.72,5.01,2,Groceries,Rice & Grains,Cash on Delivery
+ADG-00336,9.21,1.72,3,Groceries,Water & Beverages,Cash on Delivery
+ADG-00337,40.13,5.18,2,Fresh Food,Fish & Seafood,Sahal
+ADG-00337,74.58,9.4,4,Clothing,Women's Clothing,Sahal
+ADG-00337,47.01,10.95,3,Clothing,Women's Clothing,Sahal
+ADG-00338,48.87,10.47,2,Clothing,Children's Clothing,EVC Plus
+ADG-00338,9.16,0.9,2,Clothing,Fashion Accessories,EVC Plus
+ADG-00338,259.58,36.12,2,Electronics,TV & Audio,EVC Plus
+ADG-00339,23.66,3.94,2,Clothing,Children's Clothing,Sahal
+ADG-00339,7.4,1.07,1,Groceries,Milk & Dairy,Sahal
+ADG-00339,29.78,3.13,4,Fresh Food,Vegetables,Sahal
+ADG-00340,28.88,6.79,4,Groceries,Milk & Dairy,Zaad
+ADG-00340,49.98,9.82,2,Clothing,Bags,Zaad
+ADG-00340,49.7,11.13,1,Electronics,Headphones,Zaad
+ADG-00341,30.23,4.58,5,Groceries,Sugar,Zaad
+ADG-00341,61.31,10.63,5,Groceries,Rice & Grains,Zaad
+ADG-00341,1.34,0.22,2,Groceries,Milk & Dairy,Zaad
+ADG-00342,167.52,29.57,2,Electronics,Home Appliances,Zaad
+ADG-00342,12.65,2.46,3,Fresh Food,Fruits,Zaad
+ADG-00342,6.51,0.88,3,Fresh Food,Chicken,Zaad
+ADG-00343,344.75,52.08,2,Electronics,Mobile Phones,Sahal
+ADG-00343,123.88,24.34,3,Electronics,Home Appliances,Sahal
+ADG-00343,72.2,12.56,4,Electronics,Computer Accessories,Sahal
+ADG-00344,29.67,2.69,5,Groceries,Pasta,EVC Plus
+ADG-00344,20.86,3.8,1,Electronics,Home Appliances,EVC Plus
+ADG-00344,40.04,6.84,5,Groceries,Cooking Oil,EVC Plus
+ADG-00345,12.97,1.13,3,Groceries,Sugar,Bank Transfer
+ADG-00345,52.06,10.33,3,Clothing,Bags,Bank Transfer
+ADG-00345,12.41,2.89,2,Groceries,Rice & Grains,Bank Transfer
+ADG-00346,7.38,1.66,4,Groceries,Milk & Dairy,EVC Plus
+ADG-00346,27.94,4.44,1,Clothing,Men's Clothing,EVC Plus
+ADG-00346,479.79,81.8,3,Electronics,TV & Audio,EVC Plus
+ADG-00347,404.08,69.52,3,Electronics,Mobile Phones,Cash on Delivery
+ADG-00347,39.95,5.24,5,Clothing,Women's Clothing,Cash on Delivery
+ADG-00347,24.68,3.05,3,Electronics,Phone Accessories,Cash on Delivery
+ADG-00348,26.46,2.44,5,Groceries,Milk & Dairy,EVC Plus
+ADG-00348,9.78,1.04,1,Groceries,Cooking Oil,EVC Plus
+ADG-00348,5.54,1.06,3,Groceries,Water & Beverages,EVC Plus
+ADG-00349,6.57,1.07,2,Fresh Food,Fresh Meat,Zaad
+ADG-00349,27.06,6.11,4,Fresh Food,Chicken,Zaad
+ADG-00349,24.37,2.68,5,Groceries,Cooking Oil,Zaad
+ADG-00350,66.18,13.79,5,Clothing,Fashion Accessories,Sahal
+ADG-00350,8.26,1.88,1,Fresh Food,Fruits,Sahal
+ADG-00350,18.17,2.74,3,Fresh Food,Fresh Meat,Sahal
+ADG-00351,37.82,3.2,2,Clothing,Children's Clothing,Sahal
+ADG-00351,70.26,7.22,2,Clothing,Women's Clothing,Sahal
+ADG-00351,7.39,0.68,2,Groceries,Cooking Oil,Sahal
+ADG-00352,4.85,0.47,4,Groceries,Pasta,Sahal
+ADG-00352,32.41,3.21,5,Clothing,Bags,Sahal
+ADG-00352,17.02,3.42,3,Groceries,Flour,Sahal
+ADG-00353,10.93,0.93,2,Fresh Food,Vegetables,EVC Plus
+ADG-00353,15.54,1.64,5,Groceries,Milk & Dairy,EVC Plus
+ADG-00353,5.97,1.02,5,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00354,7.74,0.83,2,Fresh Food,Fresh Herbs,Zaad
+ADG-00354,32.73,7.44,1,Clothing,Men's Clothing,Zaad
+ADG-00354,122.44,13.42,3,Clothing,Shoes,Zaad
+ADG-00355,10.87,1.76,4,Groceries,Water & Beverages,Bank Transfer
+ADG-00355,5.23,0.51,3,Fresh Food,Fresh Dairy,Bank Transfer
+ADG-00355,10.43,0.9,3,Groceries,Water & Beverages,Bank Transfer
+ADG-00356,20.01,2.6,4,Groceries,Milk & Dairy,Zaad
+ADG-00356,184.02,23.28,2,Electronics,Home Appliances,Zaad
+ADG-00356,36.42,7.59,1,Clothing,Women's Clothing,Zaad
+ADG-00357,2.98,0.49,1,Groceries,Pasta,Cash on Delivery
+ADG-00357,33.69,6.44,2,Clothing,Men's Clothing,Cash on Delivery
+ADG-00357,25.32,5.98,2,Electronics,Computer Accessories,Cash on Delivery
+ADG-00358,5.26,0.78,1,Fresh Food,Chicken,EVC Plus
+ADG-00358,22.81,4.59,5,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00358,91.09,16.08,3,Clothing,Shoes,EVC Plus
+ADG-00359,4.53,0.54,4,Fresh Food,Vegetables,EVC Plus
+ADG-00359,0.82,0.16,2,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00359,53.69,7.58,1,Clothing,Shoes,EVC Plus
+ADG-00360,5.63,0.92,1,Groceries,Flour,EVC Plus
+ADG-00360,12.22,1.95,2,Fresh Food,Chicken,EVC Plus
+ADG-00360,55.14,9.18,3,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00361,495.08,107.16,4,Electronics,Mobile Phones,EVC Plus
+ADG-00361,2.1,0.39,1,Fresh Food,Fruits,EVC Plus
+ADG-00361,19.73,2.0,2,Clothing,Fashion Accessories,EVC Plus
+ADG-00362,86.01,16.31,4,Clothing,Bags,Cash on Delivery
+ADG-00362,69.8,11.24,5,Fresh Food,Chicken,Cash on Delivery
+ADG-00362,77.96,13.93,5,Fresh Food,Chicken,Cash on Delivery
+ADG-00363,13.61,2.91,5,Groceries,Rice & Grains,Zaad
+ADG-00363,2.0,0.45,5,Fresh Food,Fresh Herbs,Zaad
+ADG-00363,14.85,2.04,4,Fresh Food,Fruits,Zaad
+ADG-00364,56.07,9.8,2,Clothing,Women's Clothing,Zaad
+ADG-00364,195.1,20.91,3,Electronics,Mobile Phones,Zaad
+ADG-00364,26.86,3.96,4,Fresh Food,Fruits,Zaad
+ADG-00365,5.56,0.73,5,Groceries,Pasta,Sahal
+ADG-00365,25.75,4.07,5,Fresh Food,Fresh Meat,Sahal
+ADG-00365,68.67,14.41,3,Clothing,Women's Clothing,Sahal
+ADG-00366,23.31,2.62,3,Groceries,Milk & Dairy,Zaad
+ADG-00366,6.04,1.0,1,Fresh Food,Fresh Dairy,Zaad
+ADG-00366,53.82,7.77,3,Groceries,Rice & Grains,Zaad
+ADG-00367,19.8,2.45,1,Clothing,Bags,Sahal
+ADG-00367,44.46,6.03,4,Fresh Food,Fish & Seafood,Sahal
+ADG-00367,32.65,4.87,5,Groceries,Milk & Dairy,Sahal
+ADG-00368,14.25,2.17,3,Groceries,Sugar,Cash on Delivery
+ADG-00368,27.35,4.45,1,Clothing,Women's Clothing,Cash on Delivery
+ADG-00368,8.61,1.82,2,Groceries,Pasta,Cash on Delivery
+ADG-00369,1091.73,245.74,5,Electronics,TV & Audio,Sahal
+ADG-00369,45.6,6.31,1,Electronics,Computer Accessories,Sahal
+ADG-00369,38.92,5.67,3,Groceries,Cooking Oil,Sahal
+ADG-00370,52.7,6.38,3,Clothing,Children's Clothing,Cash on Delivery
+ADG-00370,7.18,0.79,2,Fresh Food,Chicken,Cash on Delivery
+ADG-00370,16.56,3.95,4,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00371,1.44,0.3,2,Groceries,Milk & Dairy,EVC Plus
+ADG-00371,14.53,2.29,1,Groceries,Cooking Oil,EVC Plus
+ADG-00371,15.63,3.42,3,Groceries,Flour,EVC Plus
+ADG-00372,133.18,26.09,4,Clothing,Men's Clothing,Cash on Delivery
+ADG-00372,30.71,7.04,5,Groceries,Flour,Cash on Delivery
+ADG-00372,33.49,7.67,5,Fresh Food,Fresh Dairy,Cash on Delivery
+ADG-00373,34.56,7.23,5,Electronics,Phone Accessories,Zaad
+ADG-00373,13.23,1.52,2,Groceries,Sugar,Zaad
+ADG-00373,17.5,2.11,3,Groceries,Tea & Coffee,Zaad
+ADG-00374,9.96,1.47,1,Fresh Food,Fresh Meat,Bank Transfer
+ADG-00374,23.25,4.52,2,Clothing,Children's Clothing,Bank Transfer
+ADG-00374,30.22,5.99,5,Clothing,Men's Clothing,Bank Transfer
+ADG-00375,14.5,2.79,3,Groceries,Sugar,Cash on Delivery
+ADG-00375,46.51,5.48,1,Electronics,Computer Accessories,Cash on Delivery
+ADG-00375,37.22,8.44,4,Fresh Food,Fruits,Cash on Delivery
+ADG-00376,29.2,6.5,3,Electronics,Phone Accessories,EVC Plus
+ADG-00376,213.96,43.37,3,Electronics,Computer Accessories,EVC Plus
+ADG-00376,26.15,5.54,3,Fresh Food,Fruits,EVC Plus
+ADG-00377,89.65,18.94,4,Clothing,Children's Clothing,EVC Plus
+ADG-00377,30.3,4.13,3,Clothing,Fashion Accessories,EVC Plus
+ADG-00377,27.13,4.14,5,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00378,131.58,13.39,4,Clothing,Women's Clothing,EVC Plus
+ADG-00378,4.38,0.41,3,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00378,54.57,11.29,5,Groceries,Cooking Oil,EVC Plus
+ADG-00379,2.53,0.48,2,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00379,11.54,1.6,2,Clothing,Children's Clothing,EVC Plus
+ADG-00379,25.71,5.96,5,Fresh Food,Chicken,EVC Plus
+ADG-00380,108.06,23.37,2,Electronics,Home Appliances,EVC Plus
+ADG-00380,12.8,1.21,5,Groceries,Sugar,EVC Plus
+ADG-00380,3.27,0.54,1,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00381,22.81,4.79,2,Groceries,Tea & Coffee,Sahal
+ADG-00381,6.6,1.43,4,Groceries,Pasta,Sahal
+ADG-00381,16.08,1.77,3,Fresh Food,Fresh Dairy,Sahal
+ADG-00382,102.85,12.1,3,Clothing,Men's Clothing,Cash on Delivery
+ADG-00382,14.37,2.64,3,Fresh Food,Vegetables,Cash on Delivery
+ADG-00382,10.71,2.53,2,Groceries,Pasta,Cash on Delivery
+ADG-00383,55.11,6.67,4,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00383,7.33,0.86,1,Groceries,Rice & Grains,Cash on Delivery
+ADG-00383,937.78,196.54,5,Electronics,TV & Audio,Cash on Delivery
+ADG-00384,47.06,8.82,3,Fresh Food,Chicken,Zaad
+ADG-00384,24.35,2.61,5,Groceries,Rice & Grains,Zaad
+ADG-00384,23.61,3.09,4,Fresh Food,Fresh Meat,Zaad
+ADG-00385,3.93,0.39,3,Groceries,Flour,Cash on Delivery
+ADG-00385,182.39,22.85,3,Electronics,Headphones,Cash on Delivery
+ADG-00385,438.45,65.65,3,Electronics,TV & Audio,Cash on Delivery
+ADG-00386,68.23,15.53,2,Clothing,Shoes,Zaad
+ADG-00386,4.64,0.41,1,Fresh Food,Chicken,Zaad
+ADG-00386,5.45,0.84,3,Groceries,Pasta,Zaad
+ADG-00387,15.33,2.44,5,Groceries,Water & Beverages,EVC Plus
+ADG-00387,17.89,2.01,1,Clothing,Women's Clothing,EVC Plus
+ADG-00387,63.47,10.8,5,Groceries,Cooking Oil,EVC Plus
+ADG-00388,38.81,4.23,5,Fresh Food,Fruits,EVC Plus
+ADG-00388,98.64,21.9,4,Electronics,Phone Accessories,EVC Plus
+ADG-00388,14.46,3.31,4,Groceries,Flour,EVC Plus
+ADG-00389,27.26,5.06,4,Groceries,Flour,Cash on Delivery
+ADG-00389,87.38,11.6,5,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00389,17.21,4.13,3,Groceries,Pasta,Cash on Delivery
+ADG-00390,21.51,1.91,3,Groceries,Rice & Grains,Cash on Delivery
+ADG-00390,3.39,0.37,1,Groceries,Sugar,Cash on Delivery
+ADG-00390,22.67,2.57,1,Electronics,Home Appliances,Cash on Delivery
+ADG-00391,5.88,1.22,1,Groceries,Cooking Oil,Bank Transfer
+ADG-00391,33.79,6.3,5,Clothing,Children's Clothing,Bank Transfer
+ADG-00391,34.48,7.64,2,Clothing,Bags,Bank Transfer
+ADG-00392,12.59,2.64,1,Fresh Food,Chicken,Sahal
+ADG-00392,13.21,2.14,4,Fresh Food,Chicken,Sahal
+ADG-00392,109.26,21.22,2,Electronics,Computer Accessories,Sahal
+ADG-00393,8.52,1.28,1,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00393,117.96,11.85,3,Electronics,Home Appliances,EVC Plus
+ADG-00393,83.44,14.27,5,Electronics,Phone Accessories,EVC Plus
+ADG-00394,144.79,21.15,1,Electronics,TV & Audio,Bank Transfer
+ADG-00394,16.54,2.26,5,Fresh Food,Fresh Herbs,Bank Transfer
+ADG-00394,5.49,1.09,5,Fresh Food,Fresh Dairy,Bank Transfer
+ADG-00395,11.91,2.62,1,Clothing,Shoes,Sahal
+ADG-00395,16.48,2.02,4,Groceries,Pasta,Sahal
+ADG-00395,17.85,3.56,2,Electronics,Phone Accessories,Sahal
+ADG-00396,554.06,44.84,4,Electronics,Mobile Phones,Bank Transfer
+ADG-00396,31.93,4.62,4,Groceries,Cooking Oil,Bank Transfer
+ADG-00396,68.07,8.74,5,Clothing,Fashion Accessories,Bank Transfer
+ADG-00397,59.5,5.59,4,Clothing,Fashion Accessories,EVC Plus
+ADG-00397,9.98,1.91,1,Groceries,Tea & Coffee,EVC Plus
+ADG-00397,19.4,2.0,2,Groceries,Rice & Grains,EVC Plus
+ADG-00398,14.3,2.91,2,Clothing,Bags,Card
+ADG-00398,1.7,0.38,1,Groceries,Sugar,Card
+ADG-00398,120.64,26.25,4,Clothing,Shoes,Card
+ADG-00399,3.0,0.29,1,Groceries,Sugar,EVC Plus
+ADG-00399,191.54,37.91,4,Clothing,Shoes,EVC Plus
+ADG-00399,11.11,1.6,3,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00400,11.52,1.98,5,Groceries,Rice & Grains,EVC Plus
+ADG-00400,90.24,8.91,4,Fresh Food,Fresh Meat,EVC Plus
+ADG-00400,5.88,0.88,3,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00401,85.77,13.83,3,Clothing,Shoes,EVC Plus
+ADG-00401,11.13,2.41,3,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00401,99.02,19.38,2,Clothing,Shoes,EVC Plus
+ADG-00402,44.21,9.19,3,Clothing,Fashion Accessories,EVC Plus
+ADG-00402,24.12,4.82,2,Clothing,Bags,EVC Plus
+ADG-00402,25.56,4.52,2,Clothing,Women's Clothing,EVC Plus
+ADG-00403,151.54,25.62,3,Electronics,Home Appliances,EVC Plus
+ADG-00403,85.05,8.96,3,Electronics,Headphones,EVC Plus
+ADG-00403,25.17,3.37,1,Clothing,Bags,EVC Plus
+ADG-00404,15.34,2.06,4,Groceries,Tea & Coffee,Zaad
+ADG-00404,14.84,1.55,5,Fresh Food,Fruits,Zaad
+ADG-00404,108.69,20.98,5,Clothing,Bags,Zaad
+ADG-00405,181.79,32.28,1,Electronics,Mobile Phones,Zaad
+ADG-00405,31.3,3.03,5,Clothing,Men's Clothing,Zaad
+ADG-00405,12.93,1.36,2,Fresh Food,Fresh Dairy,Zaad
+ADG-00406,15.25,2.11,1,Clothing,Shoes,Cash on Delivery
+ADG-00406,36.35,5.33,2,Clothing,Men's Clothing,Cash on Delivery
+ADG-00406,70.42,11.32,4,Clothing,Women's Clothing,Cash on Delivery
+ADG-00407,12.66,2.36,4,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00407,3.66,0.54,2,Groceries,Sugar,EVC Plus
+ADG-00407,616.49,85.0,5,Electronics,Home Appliances,EVC Plus
+ADG-00408,85.49,8.0,5,Groceries,Rice & Grains,Zaad
+ADG-00408,11.2,2.26,4,Groceries,Cooking Oil,Zaad
+ADG-00408,32.88,2.93,2,Clothing,Fashion Accessories,Zaad
+ADG-00409,540.61,103.87,4,Electronics,Home Appliances,EVC Plus
+ADG-00409,220.39,17.91,3,Electronics,Computer Accessories,EVC Plus
+ADG-00409,31.2,3.52,4,Groceries,Cooking Oil,EVC Plus
+ADG-00410,57.63,12.73,4,Clothing,Fashion Accessories,Cash on Delivery
+ADG-00410,17.73,3.52,4,Groceries,Water & Beverages,Cash on Delivery
+ADG-00410,2.39,0.4,2,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00411,6.95,1.44,1,Clothing,Women's Clothing,EVC Plus
+ADG-00411,17.68,4.21,3,Fresh Food,Vegetables,EVC Plus
+ADG-00411,18.47,2.98,3,Groceries,Rice & Grains,EVC Plus
+ADG-00412,55.76,11.03,4,Clothing,Men's Clothing,Cash on Delivery
+ADG-00412,23.28,5.19,5,Fresh Food,Vegetables,Cash on Delivery
+ADG-00412,37.21,4.76,5,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00413,15.26,2.48,2,Clothing,Bags,Cash on Delivery
+ADG-00413,3.43,0.66,4,Groceries,Water & Beverages,Cash on Delivery
+ADG-00413,6.87,1.53,1,Clothing,Men's Clothing,Cash on Delivery
+ADG-00414,59.3,10.05,5,Fresh Food,Fresh Meat,Zaad
+ADG-00414,72.38,10.69,5,Clothing,Children's Clothing,Zaad
+ADG-00414,54.13,5.58,4,Fresh Food,Chicken,Zaad
+ADG-00415,176.76,17.48,5,Clothing,Women's Clothing,Bank Transfer
+ADG-00415,4.73,1.09,1,Groceries,Pasta,Bank Transfer
+ADG-00415,42.91,4.19,5,Fresh Food,Fruits,Bank Transfer
+ADG-00416,6.83,1.63,1,Groceries,Cooking Oil,Cash on Delivery
+ADG-00416,4.96,0.51,1,Groceries,Pasta,Cash on Delivery
+ADG-00416,26.8,3.07,3,Fresh Food,Fruits,Cash on Delivery
+ADG-00417,5.26,0.77,1,Groceries,Water & Beverages,Cash on Delivery
+ADG-00417,80.42,16.49,4,Fresh Food,Fish & Seafood,Cash on Delivery
+ADG-00417,3.96,0.4,5,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00418,17.53,3.44,4,Clothing,Fashion Accessories,Card
+ADG-00418,9.59,1.37,4,Groceries,Sugar,Card
+ADG-00418,12.09,2.22,4,Fresh Food,Fresh Herbs,Card
+ADG-00419,13.1,1.31,3,Fresh Food,Fresh Dairy,Bank Transfer
+ADG-00419,22.36,4.5,5,Fresh Food,Vegetables,Bank Transfer
+ADG-00419,392.74,63.0,2,Electronics,TV & Audio,Bank Transfer
+ADG-00420,58.12,7.21,2,Clothing,Bags,EVC Plus
+ADG-00420,5.03,0.89,1,Groceries,Pasta,EVC Plus
+ADG-00420,34.7,2.91,4,Fresh Food,Fruits,EVC Plus
+ADG-00421,14.52,1.76,5,Fresh Food,Fresh Dairy,Cash on Delivery
+ADG-00421,10.89,1.12,5,Groceries,Flour,Cash on Delivery
+ADG-00421,6.3,0.91,2,Groceries,Flour,Cash on Delivery
+ADG-00422,7.2,0.64,2,Fresh Food,Fresh Meat,EVC Plus
+ADG-00422,24.16,3.19,2,Fresh Food,Fresh Meat,EVC Plus
+ADG-00422,1.31,0.16,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00423,16.55,1.63,5,Fresh Food,Fresh Dairy,Zaad
+ADG-00423,15.18,2.39,5,Groceries,Pasta,Zaad
+ADG-00423,2.37,0.55,1,Fresh Food,Vegetables,Zaad
+ADG-00424,28.16,4.26,3,Groceries,Cooking Oil,Zaad
+ADG-00424,49.14,5.05,2,Clothing,Bags,Zaad
+ADG-00424,8.88,1.31,2,Fresh Food,Vegetables,Zaad
+ADG-00425,12.23,2.88,5,Groceries,Pasta,EVC Plus
+ADG-00425,11.97,2.57,3,Groceries,Pasta,EVC Plus
+ADG-00425,31.75,5.13,2,Fresh Food,Fresh Meat,EVC Plus
+ADG-00426,12.52,1.79,1,Clothing,Bags,Sahal
+ADG-00426,74.92,16.52,5,Groceries,Cooking Oil,Sahal
+ADG-00426,11.76,2.78,3,Groceries,Water & Beverages,Sahal
+ADG-00427,4.5,1.05,3,Groceries,Water & Beverages,Card
+ADG-00427,9.91,0.8,1,Groceries,Cooking Oil,Card
+ADG-00427,36.9,7.06,4,Groceries,Cooking Oil,Card
+ADG-00428,4.23,0.94,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00428,24.59,5.17,1,Clothing,Shoes,EVC Plus
+ADG-00428,30.88,6.26,4,Clothing,Children's Clothing,EVC Plus
+ADG-00429,5.67,0.65,2,Groceries,Water & Beverages,EVC Plus
+ADG-00429,5.81,1.22,3,Groceries,Milk & Dairy,EVC Plus
+ADG-00429,4.81,0.76,2,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00430,3.16,0.67,1,Groceries,Tea & Coffee,EVC Plus
+ADG-00430,13.24,2.11,3,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00430,13.94,2.46,5,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00431,0.77,0.18,1,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00431,29.39,5.54,3,Clothing,Bags,EVC Plus
+ADG-00431,261.2,49.34,5,Electronics,Computer Accessories,EVC Plus
+ADG-00432,69.48,9.15,1,Electronics,Computer Accessories,Bank Transfer
+ADG-00432,41.16,6.71,3,Clothing,Shoes,Bank Transfer
+ADG-00432,19.79,2.29,1,Fresh Food,Fish & Seafood,Bank Transfer
+ADG-00433,11.62,1.55,1,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00433,432.33,63.9,2,Electronics,Mobile Phones,Cash on Delivery
+ADG-00433,5.62,0.73,2,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00434,4.56,0.82,1,Groceries,Sugar,EVC Plus
+ADG-00434,2.62,0.31,2,Groceries,Milk & Dairy,EVC Plus
+ADG-00434,16.17,1.91,3,Fresh Food,Fruits,EVC Plus
+ADG-00435,45.05,4.22,4,Clothing,Fashion Accessories,EVC Plus
+ADG-00435,28.05,6.05,4,Groceries,Rice & Grains,EVC Plus
+ADG-00435,13.95,2.1,1,Groceries,Cooking Oil,EVC Plus
+ADG-00436,14.18,3.06,5,Groceries,Rice & Grains,Zaad
+ADG-00436,29.72,5.23,4,Fresh Food,Fish & Seafood,Zaad
+ADG-00436,66.07,13.69,4,Clothing,Men's Clothing,Zaad
+ADG-00437,41.1,7.15,4,Groceries,Rice & Grains,Cash on Delivery
+ADG-00437,67.06,11.73,5,Groceries,Rice & Grains,Cash on Delivery
+ADG-00437,41.87,5.07,2,Clothing,Bags,Cash on Delivery
+ADG-00438,38.86,8.06,2,Clothing,Shoes,Zaad
+ADG-00438,18.84,4.4,5,Groceries,Milk & Dairy,Zaad
+ADG-00438,112.95,23.05,5,Clothing,Children's Clothing,Zaad
+ADG-00439,7.21,0.59,3,Groceries,Water & Beverages,Zaad
+ADG-00439,1.02,0.16,2,Fresh Food,Fresh Herbs,Zaad
+ADG-00439,61.26,14.47,4,Clothing,Men's Clothing,Zaad
+ADG-00440,36.05,6.89,2,Clothing,Children's Clothing,Cash on Delivery
+ADG-00440,654.55,111.65,3,Electronics,TV & Audio,Cash on Delivery
+ADG-00440,11.86,1.15,4,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00441,26.18,4.05,2,Groceries,Rice & Grains,EVC Plus
+ADG-00441,15.11,2.12,3,Groceries,Pasta,EVC Plus
+ADG-00441,3.18,0.29,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00442,8.31,1.88,2,Groceries,Pasta,EVC Plus
+ADG-00442,4.6,0.5,2,Fresh Food,Fruits,EVC Plus
+ADG-00442,64.93,10.96,2,Electronics,Computer Accessories,EVC Plus
+ADG-00443,0.66,0.12,1,Groceries,Milk & Dairy,Sahal
+ADG-00443,3.03,0.34,1,Fresh Food,Fresh Dairy,Sahal
+ADG-00443,52.62,12.13,3,Fresh Food,Fresh Meat,Sahal
+ADG-00444,70.28,16.01,1,Electronics,Mobile Phones,Sahal
+ADG-00444,94.29,13.19,5,Clothing,Women's Clothing,Sahal
+ADG-00444,7.42,1.5,2,Fresh Food,Fresh Herbs,Sahal
+ADG-00445,21.76,1.93,2,Clothing,Children's Clothing,Zaad
+ADG-00445,194.63,43.16,5,Clothing,Women's Clothing,Zaad
+ADG-00445,26.15,4.66,4,Groceries,Flour,Zaad
+ADG-00446,8.42,1.37,5,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00446,21.29,4.14,5,Groceries,Water & Beverages,EVC Plus
+ADG-00446,59.1,13.44,5,Fresh Food,Fresh Meat,EVC Plus
+ADG-00447,41.98,6.02,4,Groceries,Tea & Coffee,EVC Plus
+ADG-00447,9.72,2.09,5,Groceries,Sugar,EVC Plus
+ADG-00447,12.52,1.59,2,Groceries,Flour,EVC Plus
+ADG-00448,40.78,5.46,4,Groceries,Rice & Grains,Cash on Delivery
+ADG-00448,28.58,4.56,4,Fresh Food,Chicken,Cash on Delivery
+ADG-00448,18.13,2.22,2,Groceries,Rice & Grains,Cash on Delivery
+ADG-00449,186.15,34.06,5,Electronics,Headphones,Cash on Delivery
+ADG-00449,10.03,1.38,1,Clothing,Women's Clothing,Cash on Delivery
+ADG-00449,35.7,4.28,2,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00450,69.3,5.64,5,Groceries,Cooking Oil,Cash on Delivery
+ADG-00450,22.76,4.81,4,Groceries,Water & Beverages,Cash on Delivery
+ADG-00450,98.49,23.47,4,Clothing,Men's Clothing,Cash on Delivery
+ADG-00451,14.28,2.48,4,Groceries,Tea & Coffee,Zaad
+ADG-00451,27.08,2.54,4,Fresh Food,Chicken,Zaad
+ADG-00451,71.4,10.85,4,Clothing,Shoes,Zaad
+ADG-00452,17.61,3.49,2,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00452,4.67,0.69,3,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00452,110.41,19.2,5,Clothing,Shoes,EVC Plus
+ADG-00453,63.55,13.21,3,Electronics,Phone Accessories,EVC Plus
+ADG-00453,982.95,110.75,4,Electronics,TV & Audio,EVC Plus
+ADG-00453,26.31,2.56,4,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00454,6.77,1.27,1,Fresh Food,Fresh Meat,EVC Plus
+ADG-00454,1.93,0.18,1,Groceries,Pasta,EVC Plus
+ADG-00454,42.57,7.9,2,Electronics,Headphones,EVC Plus
+ADG-00455,14.46,3.26,2,Groceries,Rice & Grains,EVC Plus
+ADG-00455,11.1,1.74,2,Fresh Food,Fruits,EVC Plus
+ADG-00455,21.15,2.74,2,Groceries,Tea & Coffee,EVC Plus
+ADG-00456,10.11,1.97,5,Groceries,Milk & Dairy,Cash on Delivery
+ADG-00456,7.93,1.2,1,Fresh Food,Vegetables,Cash on Delivery
+ADG-00456,36.29,8.19,2,Clothing,Bags,Cash on Delivery
+ADG-00457,3.16,0.7,1,Fresh Food,Fruits,EVC Plus
+ADG-00457,5.24,1.11,3,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00457,32.88,5.88,2,Clothing,Shoes,EVC Plus
+ADG-00458,5.77,0.55,2,Fresh Food,Fresh Herbs,Sahal
+ADG-00458,63.13,6.65,2,Clothing,Men's Clothing,Sahal
+ADG-00458,534.99,48.51,3,Electronics,TV & Audio,Sahal
+ADG-00459,8.64,1.2,5,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00459,45.76,4.87,3,Clothing,Bags,EVC Plus
+ADG-00459,9.71,1.77,4,Groceries,Rice & Grains,EVC Plus
+ADG-00460,13.87,1.99,4,Fresh Food,Fresh Herbs,Cash on Delivery
+ADG-00460,6.58,1.31,2,Groceries,Flour,Cash on Delivery
+ADG-00460,5.66,0.67,1,Fresh Food,Fruits,Cash on Delivery
+ADG-00461,13.51,1.12,2,Fresh Food,Fresh Meat,EVC Plus
+ADG-00461,4.51,0.64,1,Groceries,Milk & Dairy,EVC Plus
+ADG-00461,13.37,1.84,3,Groceries,Rice & Grains,EVC Plus
+ADG-00462,260.09,22.79,2,Electronics,TV & Audio,Zaad
+ADG-00462,10.42,1.35,1,Fresh Food,Fish & Seafood,Zaad
+ADG-00462,14.36,2.91,1,Groceries,Rice & Grains,Zaad
+ADG-00463,3.51,0.3,1,Electronics,Phone Accessories,Zaad
+ADG-00463,3.43,0.76,1,Groceries,Tea & Coffee,Zaad
+ADG-00463,27.17,2.36,2,Clothing,Fashion Accessories,Zaad
+ADG-00464,85.81,15.44,5,Clothing,Children's Clothing,EVC Plus
+ADG-00464,142.82,16.31,4,Electronics,Home Appliances,EVC Plus
+ADG-00464,3.4,0.44,1,Fresh Food,Vegetables,EVC Plus
+ADG-00465,19.92,2.77,3,Fresh Food,Fruits,Cash on Delivery
+ADG-00465,17.27,3.04,4,Groceries,Tea & Coffee,Cash on Delivery
+ADG-00465,917.35,208.75,5,Electronics,Mobile Phones,Cash on Delivery
+ADG-00466,16.35,2.96,5,Groceries,Flour,EVC Plus
+ADG-00466,5.98,1.09,2,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00466,47.39,3.93,4,Electronics,Headphones,EVC Plus
+ADG-00467,4.33,0.83,2,Fresh Food,Fresh Herbs,Zaad
+ADG-00467,70.72,7.06,5,Groceries,Rice & Grains,Zaad
+ADG-00467,9.44,0.85,2,Groceries,Sugar,Zaad
+ADG-00468,18.63,1.6,4,Groceries,Cooking Oil,Zaad
+ADG-00468,775.76,102.86,4,Electronics,TV & Audio,Zaad
+ADG-00468,73.34,10.74,5,Groceries,Rice & Grains,Zaad
+ADG-00469,5.04,0.84,3,Groceries,Water & Beverages,Zaad
+ADG-00469,131.41,25.15,2,Electronics,Computer Accessories,Zaad
+ADG-00469,14.65,2.21,5,Groceries,Sugar,Zaad
+ADG-00470,108.24,25.84,2,Electronics,Mobile Phones,Bank Transfer
+ADG-00470,8.56,1.44,1,Electronics,Phone Accessories,Bank Transfer
+ADG-00470,46.5,6.89,2,Clothing,Women's Clothing,Bank Transfer
+ADG-00471,11.33,2.0,2,Groceries,Tea & Coffee,Zaad
+ADG-00471,4.72,0.97,2,Groceries,Pasta,Zaad
+ADG-00471,9.81,1.52,4,Groceries,Water & Beverages,Zaad
+ADG-00472,26.95,5.58,2,Fresh Food,Chicken,EVC Plus
+ADG-00472,24.5,4.93,4,Groceries,Sugar,EVC Plus
+ADG-00472,339.26,66.58,5,Electronics,TV & Audio,EVC Plus
+ADG-00473,21.76,3.85,3,Fresh Food,Chicken,Zaad
+ADG-00473,18.18,4.12,4,Groceries,Cooking Oil,Zaad
+ADG-00473,10.42,1.53,4,Groceries,Water & Beverages,Zaad
+ADG-00474,22.84,5.06,5,Fresh Food,Fresh Meat,Cash on Delivery
+ADG-00474,832.49,88.23,4,Electronics,Mobile Phones,Cash on Delivery
+ADG-00474,44.11,6.98,3,Clothing,Children's Clothing,Cash on Delivery
+ADG-00475,67.3,13.31,4,Clothing,Fashion Accessories,Card
+ADG-00475,36.29,6.83,3,Groceries,Rice & Grains,Card
+ADG-00475,12.36,1.89,2,Clothing,Fashion Accessories,Card
+ADG-00476,3.52,0.33,1,Groceries,Cooking Oil,Zaad
+ADG-00476,164.74,38.86,4,Clothing,Shoes,Zaad
+ADG-00476,11.3,1.68,4,Groceries,Tea & Coffee,Zaad
+ADG-00477,56.54,11.16,4,Fresh Food,Fish & Seafood,Bank Transfer
+ADG-00477,3.75,0.64,1,Clothing,Fashion Accessories,Bank Transfer
+ADG-00477,94.37,21.59,3,Clothing,Women's Clothing,Bank Transfer
+ADG-00478,8.08,0.74,4,Groceries,Cooking Oil,Zaad
+ADG-00478,85.45,16.86,4,Clothing,Bags,Zaad
+ADG-00478,8.63,0.96,2,Groceries,Water & Beverages,Zaad
+ADG-00479,629.34,69.04,5,Electronics,Home Appliances,EVC Plus
+ADG-00479,10.74,2.41,2,Groceries,Cooking Oil,EVC Plus
+ADG-00479,3.52,0.64,5,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00480,4.35,0.37,3,Groceries,Flour,Card
+ADG-00480,1.05,0.13,1,Groceries,Pasta,Card
+ADG-00480,324.11,28.1,5,Electronics,Computer Accessories,Card
+ADG-00481,162.22,37.95,5,Clothing,Shoes,EVC Plus
+ADG-00481,19.14,3.38,4,Groceries,Pasta,EVC Plus
+ADG-00481,14.87,3.43,3,Groceries,Water & Beverages,EVC Plus
+ADG-00482,26.34,5.51,3,Fresh Food,Fruits,Zaad
+ADG-00482,2.31,0.23,2,Groceries,Sugar,Zaad
+ADG-00482,3.33,0.6,2,Fresh Food,Fresh Herbs,Zaad
+ADG-00483,0.62,0.11,2,Fresh Food,Fresh Herbs,EVC Plus
+ADG-00483,44.13,9.7,1,Electronics,Headphones,EVC Plus
+ADG-00483,170.43,20.0,3,Electronics,Computer Accessories,EVC Plus
+ADG-00484,53.51,12.26,3,Clothing,Men's Clothing,EVC Plus
+ADG-00484,60.87,7.73,1,Electronics,Computer Accessories,EVC Plus
+ADG-00484,66.96,13.77,5,Groceries,Cooking Oil,EVC Plus
+ADG-00485,20.48,4.9,3,Groceries,Flour,EVC Plus
+ADG-00485,273.07,63.57,2,Electronics,Home Appliances,EVC Plus
+ADG-00485,15.25,1.64,2,Fresh Food,Fish & Seafood,EVC Plus
+ADG-00486,33.73,4.46,2,Groceries,Rice & Grains,EVC Plus
+ADG-00486,37.64,7.02,2,Fresh Food,Fresh Meat,EVC Plus
+ADG-00486,55.91,12.73,1,Electronics,Computer Accessories,EVC Plus
+ADG-00487,11.22,2.27,2,Groceries,Water & Beverages,Zaad
+ADG-00487,5.08,0.99,3,Fresh Food,Fresh Herbs,Zaad
+ADG-00487,267.07,40.04,5,Clothing,Shoes,Zaad
+ADG-00488,1.34,0.18,1,Groceries,Milk & Dairy,EVC Plus
+ADG-00488,4.71,0.47,1,Fresh Food,Vegetables,EVC Plus
+ADG-00488,27.11,3.52,5,Groceries,Sugar,EVC Plus
+ADG-00489,132.75,27.56,3,Clothing,Shoes,EVC Plus
+ADG-00489,121.2,21.15,5,Electronics,Phone Accessories,EVC Plus
+ADG-00489,78.19,10.21,5,Groceries,Rice & Grains,EVC Plus
+ADG-00490,20.84,2.15,2,Fresh Food,Chicken,Zaad
+ADG-00490,11.58,1.5,1,Clothing,Fashion Accessories,Zaad
+ADG-00490,658.35,127.09,3,Electronics,Mobile Phones,Zaad
+ADG-00491,2.07,0.43,4,Fresh Food,Fresh Herbs,Bank Transfer
+ADG-00491,17.41,1.54,2,Groceries,Tea & Coffee,Bank Transfer
+ADG-00491,105.11,13.44,4,Electronics,Phone Accessories,Bank Transfer
+ADG-00492,430.17,81.07,4,Electronics,TV & Audio,EVC Plus
+ADG-00492,117.35,23.03,4,Electronics,Home Appliances,EVC Plus
+ADG-00492,26.66,2.69,5,Groceries,Tea & Coffee,EVC Plus
+ADG-00493,27.96,2.97,3,Clothing,Fashion Accessories,EVC Plus
+ADG-00493,16.46,1.87,3,Groceries,Pasta,EVC Plus
+ADG-00493,18.32,3.98,1,Clothing,Women's Clothing,EVC Plus
+ADG-00494,29.93,2.85,2,Fresh Food,Chicken,EVC Plus
+ADG-00494,6.76,1.1,1,Electronics,Phone Accessories,EVC Plus
+ADG-00494,9.52,1.38,2,Groceries,Sugar,EVC Plus
+ADG-00495,13.32,3.1,3,Groceries,Pasta,Cash on Delivery
+ADG-00495,44.55,9.73,1,Clothing,Shoes,Cash on Delivery
+ADG-00495,46.86,4.65,4,Clothing,Children's Clothing,Cash on Delivery
+ADG-00496,5.66,0.98,5,Fresh Food,Fresh Herbs,Sahal
+ADG-00496,330.55,31.44,3,Electronics,Home Appliances,Sahal
+ADG-00496,64.0,12.32,4,Fresh Food,Chicken,Sahal
+ADG-00497,11.47,2.41,5,Groceries,Flour,Zaad
+ADG-00497,3.59,0.62,1,Groceries,Pasta,Zaad
+ADG-00497,14.06,1.59,1,Clothing,Fashion Accessories,Zaad
+ADG-00498,9.21,1.92,1,Groceries,Cooking Oil,EVC Plus
+ADG-00498,23.4,2.48,5,Groceries,Cooking Oil,EVC Plus
+ADG-00498,1.51,0.15,1,Fresh Food,Fresh Dairy,EVC Plus
+ADG-00499,137.07,25.4,4,Electronics,Phone Accessories,Sahal
+ADG-00499,82.37,10.46,5,Groceries,Rice & Grains,Sahal
+ADG-00499,20.38,2.65,5,Fresh Food,Vegetables,Sahal
+ADG-00500,2.66,0.29,1,Groceries,Flour,EVC Plus
+ADG-00500,15.25,1.75,2,Groceries,Tea & Coffee,EVC Plus
+ADG-00500,17.75,2.98,5,Fresh Food,Vegetables,EVC Plus
