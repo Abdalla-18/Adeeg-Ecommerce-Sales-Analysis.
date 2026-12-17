@@ -112,8 +112,8 @@ The .pbix file is not included in this package because the Power BI Desktop proj
 - The project is for learning and demonstration only.
 - Results should not be interpreted as actual Adeeg.com or Hayat Market business performance.
 - Payment methods, customer names, and district-level activity are illustrative.
-13. Author
-Abdalla Farah
+13. Author:
+Abdalla Farah.
 Aspiring Data Analyst | Power BI | Python | SQL | Data Visualization
 Mogadishu, Somalia
 If you find this project useful, feel free to explore the repository.
